@@ -58,11 +58,11 @@
       98% { opacity: 0; transform: translateY(4px) scale(.9) }
     }
     @keyframes label0 {
-      0%,17%,100% { opacity: .58 }
+      0%,17%,100% { opacity: .72 }
       21%,94% { opacity: 1 }
     }
     @keyframes assign0 {
-      0%,20%,100% { opacity: .52; transform: translateX(-5px) }
+      0%,20%,100% { opacity: .71; transform: translateX(-5px) }
       25%,94% { opacity: 1; transform: translateX(0) }
     }
     @keyframes trace1 {
@@ -78,11 +78,11 @@
       98% { opacity: 0; transform: translateY(4px) scale(.9) }
     }
     @keyframes label1 {
-      0%,30%,100% { opacity: .58 }
+      0%,30%,100% { opacity: .72 }
       34%,94% { opacity: 1 }
     }
     @keyframes assign1 {
-      0%,33%,100% { opacity: .52; transform: translateX(-5px) }
+      0%,33%,100% { opacity: .71; transform: translateX(-5px) }
       38%,94% { opacity: 1; transform: translateX(0) }
     }
     @keyframes trace2 {
@@ -98,11 +98,11 @@
       98% { opacity: 0; transform: translateY(4px) scale(.9) }
     }
     @keyframes label2 {
-      0%,43%,100% { opacity: .58 }
+      0%,43%,100% { opacity: .72 }
       47%,94% { opacity: 1 }
     }
     @keyframes assign2 {
-      0%,46%,100% { opacity: .52; transform: translateX(-5px) }
+      0%,46%,100% { opacity: .71; transform: translateX(-5px) }
       51%,94% { opacity: 1; transform: translateX(0) }
     }
     @keyframes trace3 {
@@ -118,11 +118,11 @@
       98% { opacity: 0; transform: translateY(4px) scale(.9) }
     }
     @keyframes label3 {
-      0%,56%,100% { opacity: .58 }
+      0%,56%,100% { opacity: .72 }
       60%,94% { opacity: 1 }
     }
     @keyframes assign3 {
-      0%,59%,100% { opacity: .52; transform: translateX(-5px) }
+      0%,59%,100% { opacity: .71; transform: translateX(-5px) }
       64%,94% { opacity: 1; transform: translateX(0) }
     }
   </style>

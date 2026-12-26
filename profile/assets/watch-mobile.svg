@@ -16,7 +16,7 @@
     @keyframes part3 { 0%,21%{opacity:0;transform:scale(.3)} 23%{opacity:1} 31%,100%{opacity:0; transform:scale(1.7)} }
     @keyframes part4 { 0%,15%{opacity:0;transform:translateY(6px)} 20%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
     @keyframes part5 { 0%,42%{opacity:0;transform:translateY(-9px)} 49%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
-    @keyframes part6 { 0%,51%{transform:translateY(111px);opacity:0}55%{opacity:1}65%{transform:translateY(-9px)}71%,97%{transform:translateY(0);opacity:1}100%{transform:translateY(70px);opacity:0} }
+    @keyframes part6 { 0%,51%{transform:translateY(44px);opacity:0}55%{opacity:1}65%{transform:translateY(-9px)}71%,97%{transform:translateY(0);opacity:1}100%{transform:translateY(44px);opacity:0} }
     @keyframes part7 { 0%,68%{opacity:0;transform:translateY(6px)} 73%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
   </style>
   <defs>

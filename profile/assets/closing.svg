@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="229" viewBox="0 0 840 229" role="img" aria-labelledby="title desc">
+  <title id="title">Every detail counts.</title>
+  <desc id="desc">The Raccura raccoon waves next to a check mark. Every detail counts.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .paw {transform-origin:229px 242px; animation:wave 8s ease-in-out infinite}
+      .eyes {transform-origin:166px 138px;animation:wink 8s ease-in-out infinite}
+      .head {transform-origin:166px 190px;animation:nod 8s ease-in-out infinite}
+      .part1 { animation: part1 10s ease-in-out infinite; transform-origin:482px 0 }
+    }
+    @keyframes wave{0%,10%,55%,100%{transform:rotate(0)}20%,32%,44%{transform:rotate(-39deg)}26%,38%{transform:rotate(-13deg)}}
+    @keyframes wink{0%,22%,24%,64%,66%,100%{transform:scaleY(1)}23%,65%{transform:scaleY(.08)}}
+    @keyframes nod{0%,10%,55%,100%{transform:rotate(0)}25%,44%{transform:rotate(-5deg)}}
+    @keyframes part1 { 0%,6%{transform:scaleX(0)} 24%,98%{transform:scaleX(1)} 100%{transform:scaleX(0)} }
+  </style>
+  <defs>
+    <linearGradient id="sheet" x1="0" x2=".9" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#ede7d5"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#314c2d"/><stop offset="1" stop-color="#10171c"/></radialGradient>
+    <pattern id="points" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r=".85" fill="#b6deb1" opacity=".17"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="840" height="229" fill="#10171c" rx="16" stroke="none" stroke-width="1"/>
+  <defs><linearGradient id="fur" x1=".13" y1="0" x2=".8" y2="1">
+      <stop stop-color="#928784"/><stop offset=".5" stop-color="#615959"/><stop offset="1" stop-color="#49454a"/>
+    </linearGradient>
+    <linearGradient id="cream" x2=".45" y2="1">
+      <stop stop-color="#fff9ef"/><stop offset="1" stop-color="#dbccc1"/>
+    </linearGradient>
+    <linearGradient id="mask" x2=".1" y2="1">
+      <stop stop-color="#463f43"/><stop offset="1" stop-color="#28262b"/>
+    </linearGradient>
+    <g id="eye">
+      <ellipse rx="20" ry="21" fill="#fffefb"/>
+      <g class="iris">
+        <ellipse rx="15" ry="18" fill="#231f23"/>
+        <circle cx="-4" cy="-6" r="5" fill="#fff"/>
+        <circle cx="6" cy="3" r="2.5" fill="#f6f7ed"/>
+      </g>
+    </g>
+    <radialGradient id="finish" cx=".22" cy="1" r=".81"><stop stop-color="#395b28"/><stop offset=".64" stop-color="#1c2e22"/><stop offset="1" stop-color="#121b1f"/></radialGradient><clipPath id="border"><rect width="840" height="229" rx="16"/></clipPath></defs><g clip-path="url(#border)"><rect x="0" y="0" width="840" height="229" fill="url(#finish)" rx="16" stroke="none" stroke-width="1"/><rect x="0" y="0" width="840" height="229" fill="url(#points)" rx="16" stroke="none" stroke-width="1"/><g transform="translate(6 -4) scale(.9)"><g class="inspector">
+      <g class="tail">
+        <path d="M115 293C24 313 7 191 32 187C74 178 86 247 138 239Z" fill="#d6c9bc"/>
+        <path d="M22 230Q40 215 66 207Q58 191 38 187Q12 184 22 230M32 258Q57 239 89 235L107 239Q69 255 56 281Z" fill="#494247"/>
+      </g>
+      <path d="M91 310Q78 221 136 180H208Q254 207 244 310Z" fill="url(#fur)"/>
+      <path d="M125 300Q111 225 169 201Q235 208 214 300Z" fill="url(#cream)"/>
+      <g class="head">
+        <path d="M70 101C39 17 86 17 124 72L210 69C260 11 294 36 264 111Z" fill="url(#cream)"/>
+        <path d="M78 92Q54 5 113 75L80 100M221 71Q282 13 253 102Z" fill="url(#mask)"/>
+        <path d="M38 158L53 149L40 146C92 101 78 53 147 63Q153 51 175 44L171 55L194 48L189 58C251 61 258 115 292 134L282 142L298 150Q255 212 177 213Q83 215 38 158" fill="url(#fur)"/>
+        <path d="M38 158C79 149 79 91 116 89Q150 86 168 152Q196 81 226 86C264 95 253 135 298 150Q267 207 178 214Q86 215 38 158" fill="url(#cream)"/>
+        <path d="M57 159C104 125 98 91 135 122L160 152Q101 200 57 159M279 152C243 132 238 93 203 116L177 152Q236 196 279 152" fill="url(#mask)"/>
+        <g fill="none" stroke="#544c4d" stroke-linecap="round" stroke-width="5">
+          <path d="M108 105Q119 98 132 106M204 102Q218 92 228 101"/>
+        </g>
+        <g class="eyes">
+          <use href="#eye" x="129" y="141"/>
+          <use href="#eye" x="211" y="137"/>
+        </g>
+        <path d="M124 185Q140 151 174 149Q209 148 230 182Q187 224 124 185" fill="url(#cream)"/>
+        <path d="M157 158C154 144 196 143 192 157Q182 179 157 158" fill="#28252a"/>
+        <ellipse cx="168" cy="153" rx="6" ry="2.5" fill="#736c70"/>
+        <path d="M150 175Q171 185 199 171Q180 209 150 175" fill="#2c282b"/>
+        <path d="M164 186Q174 180 186 185Q178 194 164 186" fill="#a6d94a"/>
+      </g>
+      <path d="M121 218Q87 221 76 260Q70 292 96 290L118 262Z" fill="url(#fur)"/>
+      <g class="paw" fill="url(#mask)">
+        <path d="M222 226Q251 220 273 214L284 201C293 186 301 193 297 202L294 207L316 203C332 202 332 215 318 218L305 222Q319 237 289 241L239 258Q214 259 222 226"/>
+      </g>
+    </g><g transform="translate(47 78)" ><g transform="scale(1)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#dffeac" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(290 52)" ><g transform="scale(0.6)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#ade765" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(302 80)" ><g transform="scale(1.1)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#ade765" stroke-linecap="round" stroke-linejoin="round" /></g></g></g><g transform="translate(354 80)" ><circle cx="0" cy="0" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(0 0)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="24" y="7" style="font-family:Arial, sans-serif;font-size:20px;font-weight:600;fill:#dffeac;text-anchor:start">RC-047  ·  Review complete</text>
+</g><text x="339" y="145" style="font-family:Arial, sans-serif;font-size:48px;font-weight:700;fill:#f1f5f4;text-anchor:start">Every detail counts.</text>
+<g class="part1"><path d="M482 166Q616 151 785 163" stroke="#ade765" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+</svg>

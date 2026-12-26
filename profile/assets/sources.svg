@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="412" viewBox="0 0 840 412" role="img" aria-labelledby="title description">
+  <title id="title">One order across three sources</title>
+  <desc id="description">Searching RC-047 finds the supplier’s €1,200 invoice by email, a photo of one damaged carton in the driver’s chat and a warehouse scan counting twelve cartons.</desc>
+  <style>
+    text {font:20px Arial,sans-serif;fill:#e6edf3}
+    .heading {font-size:24px;font-weight:700}
+    .sub {font-size:18px;fill:#bacbcd}
+    .match {font-size:23px;font-weight:700;fill:#ade765}
+    .print {font:bold 19px Georgia,serif;fill:#3a3933}
+    .value {font-size:18px;font-weight:bold;fill:#27471a}
+    .query {font:bold 24px Consolas,monospace}
+    .count {font-size:18px;fill:#c8ee9b}
+    @media (prefers-reduced-motion: no-preference) {
+      .lit,.match,.invoice,.focus,.scan,.chat,.count {animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+      .line0 {animation-name:draw0}
+      .line1 {animation-name:draw1}
+      .line2 {animation-name:draw2}
+      .item0 {animation-name:appear0}
+      .item1 {animation-name:appear1}
+      .item2 {animation-name:appear2}
+      .invoice {animation-name:open}
+      .focus {animation-name:mark;transform-origin:16px -13px}
+      .chat {animation-name:appear1}
+      .scan {animation-name:lift}
+      .count {animation-name:count}
+    }
+    @keyframes open {
+      0%,11%,100% {transform:translateY(23px)}
+      22%,95% {transform:translateY(0)}
+    }
+    @keyframes mark {
+      0%,30%,100% {opacity:0;transform:scale(1.35)}
+      39%,95% {opacity:1;transform:scale(1)}
+    }
+    @keyframes lift {
+      0%,49%,100% {transform:translateY(20px)}
+      59%,95% {transform:translateY(0)}
+    }
+    @keyframes count {
+      0%,66%,100% {opacity:0}
+      71%,95% {opacity:1}
+    }
+    @keyframes draw0 {
+      0%,7%,100% {stroke-dashoffset:101}
+      17%,95% {stroke-dashoffset:0}
+    }
+    @keyframes appear0 {
+      0%,23%,100% {opacity:0;transform:translateY(5px)}
+      30%,95% {opacity:1;transform:translateY(0)}
+    }
+    @keyframes draw1 {
+      0%,25%,100% {stroke-dashoffset:101}
+      35%,95% {stroke-dashoffset:0}
+    }
+    @keyframes appear1 {
+      0%,41%,100% {opacity:0;transform:translateY(5px)}
+      48%,95% {opacity:1;transform:translateY(0)}
+    }
+    @keyframes draw2 {
+      0%,43%,100% {stroke-dashoffset:101}
+      53%,95% {stroke-dashoffset:0}
+    }
+    @keyframes appear2 {
+      0%,59%,100% {opacity:0;transform:translateY(5px)}
+      66%,95% {opacity:1;transform:translateY(0)}
+    }
+  </style>
+  <defs>
+    <linearGradient id="paper" x2=".25" y2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#e8e1cd"/></linearGradient>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#c1e6eb"/><stop offset="1" stop-color="#8eccdc"/></linearGradient>
+    <linearGradient id="mint" x2=".1" y2="1"><stop stop-color="#d5f3ab"/><stop offset="1" stop-color="#9acd6c"/></linearGradient>
+    <linearGradient id="yellow" x2="0" y2="1"><stop stop-color="#ffdf90"/><stop offset="1" stop-color="#e8ab58"/></linearGradient>
+    <clipPath id="photo"><rect x="-80" y="-61" width="160" height="111" rx="12"/></clipPath>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".9" fill="#9bd2be" opacity=".12"/></pattern>
+  </defs>
+  <rect width="840" height="412" rx="16" fill="#10171c"/>
+  <rect width="840" height="309" rx="16" fill="url(#dots)"/>
+
+
+  <path d="M420 79V91Q420 108 400 108H165Q150 108 150 123V133" fill="none" stroke="#547154" stroke-width="2" />
+  <path d="M420 79V91Q420 108 400 108H165Q150 108 150 123V133" class="lit line0" pathLength="100" stroke-dasharray="100 101" stroke-width="2" stroke="#ade765" fill="none"/>
+  <g transform="translate(150 214) scale(1)">
+    <ellipse cx="0" cy="74" rx="83" ry="8" opacity=".39" fill="#030706"/>
+    <g>
+      <path d="M-86-29 -10-79Q0-86 10-79L86-29V55H-86Z" fill="#86b3bf" stroke="#a1d1d8" stroke-width="2"/>
+      <path d="M-86-29H86L0 32Z" fill="#577d88"/>
+      <g transform="rotate(-5)">
+        <g class="invoice">
+          <rect x="-63" y="-73" width="126" height="98" fill="url(#paper)" rx="4"/>
+          <text class="print" x="-49" y="-49">FATURA</text>
+          <path d="M-49-40H51M-48-12H51" stroke="#9f9c8e" stroke-width="1.3"/>
+          <path d="M-49-31H-5M-49-22H-17M18-31H50M18-22H50" stroke="#c0beb1" stroke-width="4"/>
+          <g transform="translate(9 4) rotate(-7)">
+            <rect x="-39" y="-12" width="78" height="24" rx="3" fill="#d6f1ae" stroke="#598836"/>
+            <text x="0" y="6" text-anchor="middle" class="value">€1,200</text>
+          </g>
+        </g>
+      </g>
+      <path d="M-86-29 0 29 86-29V60Q86 68 78 68H-78Q-86 68-86 60Z" fill="#84bfcc" stroke="#b8dee2" stroke-width="1.5"/>
+      <path d="M-84 63 -8 14Q0 9 8 14L84 63Q82 68 77 68H-77Q-82 68-84 63Z" fill="url(#blue)" stroke="#cff1f2" stroke-width="1.5"/>
+      <circle cx="0" cy="30" r="14" fill="#46797e"/>
+      <path d="M-7 30 -2 35 7 25" fill="none" stroke="#f1fff0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <text x="150" y="332" class="heading">Supplier email</text>
+    <text x="150" y="357" class="sub">Invoice</text>
+    <text x="150" y="386" class="match item0">€1,200</text>
+  </g>
+  <path d="M420 79V91Q420 108 420 108H420Q420 108 420 123V133" fill="none" stroke="#547154" stroke-width="2" />
+  <path d="M420 79V91Q420 108 420 108H420Q420 108 420 123V133" class="lit line1" pathLength="100" stroke-dasharray="100 101" stroke-width="2" stroke="#ade765" fill="none"/>
+  <g transform="translate(420 214) scale(1)">
+    <ellipse cx="0" cy="74" rx="83" ry="8" opacity=".39" fill="#030706"/>
+    <g>
+      <g transform="rotate(4)">
+        <path d="M-68-69H68Q88-69 88-49V38Q88 58 68 58H-38L-68 76 -64 58H-68Q-88 58-88 38V-49Q-88-69-68-69Z" fill="url(#mint)" stroke="#d9f9b7" stroke-width="2"/>
+        <g clip-path="url(#photo)">
+          <path d="M-80-61H80V50H-80Z" fill="#577172"/>
+          <path d="M-77-58H-31V-29H-77ZM31-57H80V-29H31ZM-79-21H-51V4H-79Z" fill="#be976d"/>
+          <path d="M-54-59V-27M59-59V-29" stroke="#e4c28b" stroke-width="6"/>
+          <path d="M-80-25H80" stroke="#243b3b" stroke-width="5"/>
+          <path d="M-80 8 80-5V50H-80Z" fill="#94a5a0"/>
+          <ellipse cx="0" cy="38" rx="70" ry="10" fill="#132920" opacity=".36"/>
+          <path d="M-55-29 7-52 55-37 19-15Z" fill="#fee0a8"/>
+          <path d="M-55-29 19-15V46L-55 34Z" fill="#daaa6b"/>
+          <path d="M19-15 55-37V25L19 46Z" fill="#a2683d"/>
+          <path d="M-26-23 25-47 36-43 -14-21V-4L-26-6Z" fill="#efc789"/>
+          <path d="M2-24 20-27 29-17 26-7 15 4 11-8 2-13 -6-23Z" fill="#78452d"/>
+          <path d="M2-24 19-22 15-12Z M19-7 30-21 28-11 23-6Z" fill="#c59059"/>
+          <path d="M15-12 19-22 27-17 22-9Z" fill="#95623c"/>
+          <g transform="translate(-46 -3) skewY(10)">
+            <rect width="39" height="25" fill="#faf6e7" rx="2"/>
+            <path d="M5 6H33M6 11V20M9 11V20M13 11V20M16 11V20M22 11V20M25 11V20M29 11V20M34 11V20" stroke="#2f3332" stroke-width="1.8"/>
+          </g>
+          <g class="focus">
+            <circle cx="16" cy="-13" r="26" stroke="#473515" stroke-width="5" fill="none" opacity=".55"/>
+            <circle cx="16" cy="-13" r="26" stroke="#ffda71" stroke-width="3.5" fill="none"/>
+          </g>
+        </g>
+      </g>
+      <g class="chat">
+        <path d="M33 17H83Q96 17 96 31V42Q96 56 86 55L90 67 70 55H33Q20 55 20 42V30Q20 17 33 17Z" fill="#314b36" stroke="#a8db7e" stroke-width="2.5"/>
+        <g fill="#e0f7b5"><circle cx="41" cy="36" r="4"/><circle cx="58" cy="36" r="4"/><circle cx="75" cy="36" r="4"/></g>
+      </g>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <text x="420" y="332" class="heading">Driver chat</text>
+    <text x="420" y="357" class="sub">Photo</text>
+    <text x="420" y="386" class="match item1">1 damaged carton</text>
+  </g>
+  <path d="M420 79V91Q420 108 440 108H675Q690 108 690 123V133" fill="none" stroke="#547154" stroke-width="2" />
+  <path d="M420 79V91Q420 108 440 108H675Q690 108 690 123V133" class="lit line2" pathLength="100" stroke-dasharray="100 101" stroke-width="2" stroke="#ade765" fill="none"/>
+  <g transform="translate(690 214) scale(1)">
+    <ellipse cx="0" cy="74" rx="83" ry="8" opacity=".39" fill="#030706"/>
+    <g>
+      <path d="M-88-42Q-88-53-78-53H-33L-16-37H77Q88-37 88-26V59H-88Z" fill="#d1974f" stroke="#ffde9f" stroke-width="2"/>
+      <rect x="-63" y="-60" width="129" height="104" rx="3" fill="#deddd0" transform="rotate(8)"/>
+      <g transform="rotate(-5)">
+        <g class="scan">
+          <rect x="-62" y="-76" width="125" height="98" rx="3" fill="url(#paper)"/>
+          <g transform="translate(-50 -64)">
+            <path d="M0 0H29V23H0ZM29 7H39L47 16V23H29Z" fill="#b6d7d9" stroke="#35606b" stroke-width="2.6"/>
+            <circle cx="10" cy="24" r="5" fill="#35606b"/>
+            <circle cx="36" cy="24" r="5" fill="#35606b"/>
+            <path d="M0 40H103M0 49H47" stroke="#aaa99d" stroke-width="4"/>
+            <rect x="65" width="37" height="30" rx="4" fill="#dbedba" stroke="#63924a"/>
+            <text x="84" y="22" text-anchor="middle" class="value">12</text>
+          </g>
+        </g>
+      </g>
+      <path d="M-93-4Q-93-11-84-11H84Q93-11 93-4L86 60Q85 68 76 68H-76Q-85 68-86 60Z" fill="url(#yellow)" stroke="#ffe4ab" stroke-width="2"/>
+      <rect x="-47" y="9" width="94" height="39" fill="#fffcf2" rx="3"/>
+      <path d="M-38 16V41M-34 16V41M-30 16V41M-23 16V41M-17 16V41M-9 16V41M-4 16V41M0 16V41M5 16V41M12 16V41M15 16V41M23 16V41M27 16V41M33 16V41M37 16V41" stroke="#494135" stroke-width="2"/>
+      <path d="M-28 16V41M-16 16V41M7 16V41M19 16V41M29 16V41" stroke="#494135" stroke-width="3.5"/>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <text x="690" y="332" class="heading">Warehouse folder</text>
+    <text x="690" y="357" class="sub">Scan</text>
+    <text x="690" y="386" class="match item2">12 cartons</text>
+  </g>
+  <g transform="translate(226 20)">
+    <rect width="388" height="60" rx="16" fill="#1d2e32" stroke="#658d49" stroke-width="1.5"/>
+    <circle cx="30" cy="28" r="10" stroke="#ade765" stroke-width="2.6" fill="none"/>
+    <path d="M37 35 45 43" stroke="#ade765" stroke-width="3" stroke-linecap="round"/>
+    <text x="63" y="39" class="query">RC-047</text>
+    <text x="361" y="37" class="count" text-anchor="end">3 sources</text>
+  </g>
+</svg>

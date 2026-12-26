@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="522" viewBox="0 0 420 522" role="img" aria-labelledby="title description">
+  <title id="title">Choosing a starter template</title>
+  <desc id="description">There are 27 starter templates, 14 for Türkiye and 13 international. A customs declaration template is added to the project. A separate option opens listings from verified publishers.</desc>
+  <style>
+    text { font:20px Arial,sans-serif;fill:#e6edf3 }
+    .ring,.prompt,.pointer { opacity:0 }
+    .r2 { opacity:1 }
+    @media (prefers-reduced-motion: no-preference) {
+      .r0 { animation:first 10s infinite }
+      .r1 { animation:second 10s infinite }
+      .r2 { animation:third 10s infinite }
+      .p0 { animation:browse1 10s infinite }
+      .p1 { animation:browse2 10s infinite }
+      .p2 { animation:browse3 10s infinite }
+      .pointer { animation:pick 10s ease-in-out infinite }
+      .selected { animation:selected 10s ease-in-out infinite }
+      .prompt { animation:question 10s infinite }
+      .notice { animation:added 10s infinite }
+    }
+    @keyframes first { 0%,4%,26%,100%{opacity:0} 9%,21%{opacity:1} }
+    @keyframes second { 0%,23%,45%,100%{opacity:0} 28%,40%{opacity:1} }
+    @keyframes third { 0%,42%,100%{opacity:0} 48%,96%{opacity:1} }
+    @keyframes browse1 { 0%,4%,27%,100%{transform:translateY(0)} 11%,19%{transform:translateY(-6px)} }
+    @keyframes browse2 { 0%,23%,46%,100%{transform:translateY(0)} 29%,39%{transform:translateY(-6px)} }
+    @keyframes browse3 { 0%,42%,60%,100%{transform:translateY(0)} 48%,55%{transform:translateY(-6px)} 64%{transform:translateY(3px)} 69%{transform:translateY(0)} }
+    @keyframes pick {
+      0%,3%{opacity:0;transform:translateX(-266px)}
+      9%,18%{opacity:1;transform:translateX(-266px)}
+      29%,37%{opacity:1;transform:translateX(-133px)}
+      49%,58%{opacity:1;transform:translate(0)}
+      61%{opacity:1;transform:translateY(3px) scale(.86)}
+      64%{opacity:1;transform:translate(0)}
+      70%,100%{opacity:0;transform:translate(4px,6px)}
+    }
+    @keyframes selected { 0%,62%,100%{opacity:0;transform:scale(.5)} 68%{opacity:1;transform:scale(1.18)} 72%,96%{opacity:1;transform:scale(1)} }
+    @keyframes question { 0%,57%,100%{opacity:1} 61%,96%{opacity:0} }
+    @keyframes added { 0%,62%,100%{opacity:0;transform:translateY(6px)} 70%,95%{opacity:1;transform:translateY(0)} }
+  </style>
+  <defs>
+    <linearGradient id="paper" x1="0" x2=".7" y2="1">
+      <stop stop-color="#fffef7"/><stop offset=".73" stop-color="#f2e9d3"/><stop offset="1" stop-color="#fffdf5"/>
+    </linearGradient>
+    <linearGradient id="leather" x2="1" y2=".48">
+      <stop stop-color="#4a1825"/><stop offset=".055" stop-color="#843a49"/><stop offset=".09" stop-color="#5f2231"/>
+      <stop offset=".14" stop-color="#7e3443"/><stop offset="1" stop-color="#511927"/>
+    </linearGradient>
+    <linearGradient id="sea" x2=".5" y2="1">
+      <stop stop-color="#f6ffff"/><stop offset="1" stop-color="#c5dce0"/>
+    </linearGradient>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r=".9" fill="#a6c5ac" opacity=".16"/>
+    </pattern>
+    <g id="bill">
+      <rect width="130" height="168" x="-62" y="-79" fill="#09100f" rx="4"/>
+      <rect width="130" height="168" x="-63" y="-81" fill="#c0bbae" rx="4"/>
+      <rect width="130" height="168" x="-65" y="-84" fill="url(#paper)" rx="4"/>
+      <text x="-53" y="-55" style="font:bold 20px Georgia,serif;fill:#262d2b">e-Fatura</text>
+      <path d="M29-51l10-20 11 20zM42-51l7-12 7 12z" fill="#648f5c"/>
+      <path d="M-54-44H54M-54-8H54V37H-54ZM-54 7H54M-54 22H54M4-8V37M25-8V37" fill="none" stroke="#a09782" stroke-width="1.4"/>
+      <path d="M-53-34H5M31-34H53M-53-23H-9M31-23H53M-49-1H-13M31-1H49M-49 14H-25M37 14H49M-49 29H-9M31 29H49M16 49H54" fill="none" stroke="#777465" stroke-width="4"/>
+      <g transform="translate(-26 56) rotate(-12)">
+        <rect x="-28" y="-10" width="56" height="20" fill="none" stroke="#b66957" stroke-width="1.7" rx="2"/>
+        <text y="4" style="font:bold 11px Georgia,serif;fill:#ad5a47;text-anchor:middle">ÖRNEK</text>
+      </g>
+      <path d="M13 68q31-23 21-12T55 62" stroke="#476999" fill="none" stroke-width="2.5"/>
+      <path transform="translate(17 -26) scale(.68)" d="M4-66V-83a7 7 0 1 1 14 0v23a4.5 4.5 0 0 1-9 0v-19" stroke="#979b96" fill="none" stroke-width="3.3" stroke-linecap="round"/>
+    </g>
+    <g id="passport">
+      <rect x="-63" y="-81" width="132" height="168" rx="9" fill="#380f1c"/>
+      <rect x="-62" y="-82" width="129" height="167" rx="8" fill="#e5d8ba"/>
+      <rect x="-65" y="-84" width="130" height="167" rx="7" fill="url(#leather)" stroke="#b97579"/>
+      <rect x="-50" y="-76" width="108" height="151" rx="4" stroke="#d6b685" stroke-opacity=".6" stroke-dasharray="2 2" fill="none"/>
+      <text x="4" y="-49" style="font:bold 16px Georgia,serif;fill:#ffe3a7;text-anchor:middle">PASSPORT</text>
+      <g transform="translate(4 0)" fill="none" stroke="#f2ca8c" stroke-width="1.8">
+        <circle r="33"/><circle r="38" stroke-dasharray="1 5" stroke-linecap="round"/>
+        <g transform="rotate(19)">
+          <ellipse rx="16" ry="33"/><path d="M-33 0H33M-29-16H29M-29 16H29M0-33V33"/>
+        </g>
+        <path d="M-15 55V48H15V55H-6M-15 55V63H15V55H6"/>
+        <circle cy="55" r="5"/>
+      </g>
+    </g>
+    <g id="cargo">
+      <rect width="130" height="168" x="-60" y="-78" fill="#13251c" rx="4"/>
+      <rect width="130" height="168" x="-62" y="-81" fill="#5e8f91" rx="4"/>
+      <path d="M-65-84H37L65-56V84H-65Z" fill="url(#sea)"/>
+      <path d="M37-84V-56H65" fill="#91babe"/>
+      <text x="-53" y="-57" style="font:bold 16px Arial,sans-serif;fill:#24434f">CUSTOMS</text>
+      <rect x="-53" y="-44" width="106" height="68" fill="#a1cfd5" rx="4"/>
+      <circle cx="34" cy="-28" r="10" fill="#ffebba"/>
+      <path d="M-43-2v-26h20v26M-46-28h26M-39-28v-9h6v9" fill="#fcfaf1" stroke="#304c5d" stroke-width="2"/>
+      <path d="M-39-22h5m3 0h5" stroke="#304c5d" stroke-width="4"/>
+      <g stroke="#10171c" stroke-width=".9">
+        <path fill="#d28946" d="M-20-2v-12h18v12Z"/><path fill="#5a8687" d="M-20-14v-12h18v12Z"/>
+        <path fill="#448267" d="M-2-2v-12h18v12Z"/><path fill="#b15946" d="M16-2v-12h18v12Z"/>
+      </g>
+      <path d="M-49-4H32L48-10 36 12H-40Z" fill="#214052"/>
+      <path d="M-53 13q7-7 14 0t14 0t14 0t14 0t14 0t14 0t14 0q4-4 8 0V24H-53" fill="#508a9a"/>
+      <path d="M-53 36H53M-53 45H2M25 45H53" fill="none" stroke="#789194" stroke-width="4"/>
+      <path d="M-51 55v17m5-17v17m7-17v17m4-17v17m10-17v17m14-17v17m5-17v17m9-17v17m6-17v17m16-17v17m6-17v17m6-17v17m11-17v17m4-17v17" stroke="#214052" stroke-width="2.3"/>
+      <path d="M-30 55v17m12-17v17m16-17v17m19-17v17m25-17v17" stroke="#214052" stroke-width="4"/>
+    </g>
+  </defs>
+  <rect width="420" height="522" fill="#10171c" rx="16"/>
+  <rect x="8" y="98" width="404" height="232" fill="url(#dots)"/>
+  <g transform="translate(20 41)" fill="none" stroke="#ade765" stroke-width="2.2" stroke-linejoin="round">
+    <rect y="-13" width="12" height="12" rx="2"/><rect x="17" y="-13" width="12" height="12" rx="2"/>
+    <rect y="4" width="12" height="12" rx="2"/><rect x="17" y="4" width="12" height="12" rx="2"/>
+  </g>
+  <text x="64" y="50" style="font-size:26px;font-weight:700;fill:#f0f5f1;text-anchor:start">27 starter templates</text>
+  <text x="20" y="84" style="font-size:20px;font-weight:500;fill:#b4c7ca;text-anchor:start">14 for Türkiye  ·  13 international</text>
+  <g transform="translate(77 198)">
+      <rect class="ring r0" x="-59.5" y="-85" width="119" height="202" rx="14" fill="#203327" stroke="#7fb64a" stroke-width="1.7"/>
+      <g class="piece p0"><g transform="rotate(-5) scale(0.72)"><use href="#bill"/></g></g>
+      <text x="0" y="89" style="font-size:17px;font-weight:600;fill:#e6edf3;text-anchor:middle">e-Fatura</text>
+    </g>
+    <g transform="translate(210 198)">
+      <rect class="ring r1" x="-59.5" y="-85" width="119" height="202" rx="14" fill="#203327" stroke="#7fb64a" stroke-width="1.7"/>
+      <g class="piece p1"><g transform="rotate(5) scale(0.72)"><use href="#passport"/></g></g>
+      <text x="0" y="89" style="font-size:17px;font-weight:600;fill:#e6edf3;text-anchor:middle">Passport</text>
+    </g>
+    <g transform="translate(343 198)">
+      <rect class="ring r2" x="-59.5" y="-85" width="119" height="202" rx="14" fill="#203327" stroke="#7fb64a" stroke-width="1.7"/>
+      <g class="piece p2"><g transform="rotate(0) scale(0.72)"><use href="#cargo"/></g></g>
+      <text x="0" y="89" style="font-size:17px;font-weight:600;fill:#c6f995;text-anchor:middle">Customs</text><text x="0" y="109" style="font-size:17px;font-weight:600;fill:#c6f995;text-anchor:middle">declaration</text><g transform="translate(44 -59)"><g class="selected"><circle r="14" fill="#ade765" stroke="#10171c" stroke-width="2"/><path d="M-6 0L-1 5 7-5" stroke="#193f24" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+    </g>
+  <g transform="translate(363 232)">
+    <path class="pointer" d="M0 0L8 26L13 19L20 31L25 28L18 16L27 15Z" fill="#fbfdfd" stroke="#253438" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(210 360)">
+    <g class="prompt"><text x="0" y="12" style="font-size:21px;font-weight:500;fill:#e6edf3;text-anchor:middle">Choose a template for your project</text></g>
+    <g class="notice">
+      <text x="0" y="0" style="font-size:22px;font-weight:700;fill:#ade765;text-anchor:middle">Customs declaration</text><text x="0" y="28" style="font-size:21px;font-weight:500;fill:#e6edf3;text-anchor:middle">added to the project</text>
+    </g>
+  </g>
+  <path d="M22 418H398" stroke="#37474b" stroke-width="1.5"/>
+  <g transform="translate(35 468)">
+    <path d="M0-14L13-9V-2Q13 10 0 16Q-13 10-13-2V-9Z M-6 0L-2 4 6-5" fill="none" stroke="#9cdbd2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="29" y="-4" style="font-size:20px;font-weight:400;fill:#b4c7ca;text-anchor:start">Browse more templates from</text><text x="29" y="23" style="font-size:21px;font-weight:600;fill:#d9e9eb;text-anchor:start">verified publishers</text>
+  </g>
+</svg>

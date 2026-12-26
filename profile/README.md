@@ -6,9 +6,9 @@
 </p>
 
 **Raccura** turns documents, audio and video into structured data you can verify.
-Select a value to see the exact line, hear the spoken words or open the video frame behind it.
+Select a value to see the exact line, hear the words or open the video frame behind it.
 
-Follow order **RC-047** from a handwritten correction to a damaged delivery. Then see
+Follow sample order **RC-047** from a handwritten correction to a damaged delivery. Then see
 [what changes on the fourth invoice](#what-changes-on-the-fourth-invoice) and
 [how the next claim finds you](#how-the-next-claim-finds-you).
 
@@ -108,8 +108,7 @@ on the original slip.
 
 Send a supplier an expiring upload link that works without a login. At the dock, use a
 browser or the iOS or Android app. Follow the camera’s glare and tilt cues, scan the
-barcode and record a voice note. The slip, note and inspection clip upload when the
-connection returns.
+barcode and record a voice note. Both files upload when the connection returns.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/capture-mobile.svg">
@@ -125,13 +124,26 @@ Drop in three delivery slips. Select each suggested field to see where it came f
 Test the draft on your samples and compare accuracy, skipped values and cost per page
 before publishing.
 
-You can also choose from **27 starter templates**, including 14 for Türkiye. Start with an e-Fatura,
-e-İrsaliye, bank receipt or customs declaration. Browse the marketplace for templates
-from other publishers and review updates before changing your copy.
-
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/samples-mobile.svg">
   <img src="./assets/samples.svg" width="100%" alt="Three sample delivery slips suggest Order, Cartons and Damaged. The highlighted example gives RC-047, 12 and 1.">
+</picture>
+
+</details>
+
+<details>
+<summary><strong>Choose from 27 starter templates</strong></summary>
+
+Pick a customs declaration for this shipment, a passport for identity checks or an
+e-Fatura for accounting. The library includes **14 templates for Türkiye**
+and **13 international templates**.
+
+Explore more templates from verified publishers in the marketplace. Review each
+update before applying it to your own copy.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/templates-mobile.svg">
+  <img src="./assets/templates.svg" width="100%" alt="The template library shows an e-Fatura, a passport and a customs declaration. The customs declaration is added to the project.">
 </picture>
 
 </details>
@@ -169,8 +181,8 @@ each decision to the recording.
 <details>
 <summary><strong>Ask Raccura what happened and what is still unknown</strong></summary>
 
-“What time on Friday?” The supplier gave a day but no time. Raccura says so, and
-links each part of the answer to the call or the video.
+“What time on Friday?” The supplier gave a day but no time. Raccura points out the
+missing detail and links each fact to the call or the video.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/ask-mobile.svg">
@@ -222,9 +234,8 @@ on hold and alerts the claims team with the deadline and the evidence it needs.
 Raccura draws the steps and marks the assumptions. Run a ₺64,000 test invoice through
 the draft. Finance gets the approval step. You decide when to publish.
 
-Connect your own assistant to find files you can open or draft a workflow. Add a custom
-supplier check and send approved invoices to your accounting system. If it goes offline,
-Raccura resumes delivery when it returns.
+Add a supplier check before sending approved invoices to accounting. If delivery fails,
+Raccura retries and lists any invoices that still need you to resend them.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/approve-mobile.svg">
@@ -234,16 +245,17 @@ Raccura resumes delivery when it returns.
 </details>
 
 <details>
-<summary><strong>Preserve the claim until the dispute closes</strong></summary>
+<summary><strong>Give your own assistant a task</strong></summary>
 
-Place RC-047 on legal hold. New evidence that matches the hold stays with the case.
-When the dispute closes and the hold is released, a pending deletion request can resume.
-A signed certificate records what was removed and when the last backup expires.
-Unconfirmed requests to other systems stay visible.
+“Find RC-047 and draft an alert for damaged deliveries.”
+
+Your connected assistant can open the same files you can. It finds the delivery slip,
+reads the damage count and prepares a rule for notifying Claims. The draft waits for
+your review.
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/vault-mobile.svg">
-  <img src="./assets/vault.svg" width="100%" alt="A safe protects the RC-047 file. The hold is released after the dispute closes and the completed deletion receives a signed certificate.">
+  <source media="(max-width: 600px)" srcset="./assets/assistant-mobile.svg">
+  <img src="./assets/assistant.svg" width="100%" alt="A connected assistant uses your permissions to find the RC-047 slip and draft a damage alert. Only a person can publish it.">
 </picture>
 
 </details>
@@ -263,9 +275,12 @@ On invoice four, the supplier is already correct.
 <details>
 <summary><strong>See what happens when the supplier redesigns the invoice</strong></summary>
 
-The supplier name moves below the item table. As accuracy drops, Raccura sends just
-that field back to the review queue. Your team can keep processing the rest of the invoice.
-Raccura compares results with earlier invoices and rolls back changes that hurt accuracy.
+The supplier name moves below the item table. When accuracy drops, Raccura flags the
+supplier field for review. The other values stay in place. Confirm the supplier to
+send the invoice on.
+
+If an accuracy alert within seven days of an update points to that update as the cause,
+Raccura restores the previous version and alerts the project owner.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/quality-mobile.svg">
@@ -276,10 +291,10 @@ Raccura compares results with earlier invoices and rolls back changes that hurt 
 
 ## How the next claim finds you
 
-Search for delivery notes with **more than zero damaged cartons**. Open the match on
+Find delivery notes with **at least one damaged carton**. Open the match on
 RC-047 to see the handwritten evidence. Save that search as an alert.
 
-When **RC-048** arrives with two damaged cartons, Claims hears about it.
+When **RC-048** arrives with two damaged cartons, Raccura alerts the claims team.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/watch-mobile.svg">
@@ -287,26 +302,70 @@ When **RC-048** arrives with two damaged cartons, Claims hears about it.
 </picture>
 
 <details>
-<summary><strong>Follow the same search across your team’s inboxes and folders</strong></summary>
+<summary><strong>Find the same order in email, chat and a shared folder</strong></summary>
 
-A supplier emails a PDF, a driver sends a photo in chat and the warehouse saves a scan
-to a shared folder. Search all three by phrase, meaning or field value. Even the result
-count reflects what you’re allowed to open.
+Search for **RC-047**. The supplier’s email includes the €1,200 invoice, the driver’s
+photo shows one damaged carton and the warehouse scan confirms twelve cartons.
+Search by phrase, meaning or field value. Even the result count reflects what you
+can open.
 
 Send urgent exceptions straight to Claims and group routine updates into a digest.
 Use a contract’s renewal date to schedule a reminder. Keep approved records in sync
-with your own storage, cloud drive or accounting system.
+with your own storage or accounting system.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/sources-mobile.svg">
+  <img src="./assets/sources.svg" width="100%" alt="A search for RC-047 finds the original invoice in email, a photo of the damage in chat and a scan in the warehouse folder.">
+</picture>
 
 </details>
 
 <details>
-<summary><strong>Run the same review inside a private network</strong></summary>
+<summary><strong>Review an order without an internet connection</strong></summary>
 
-A warehouse can scan, review and search on its own servers without an internet connection.
-Keep sensitive projects on site, choose where other files are processed and control
-which services can access them.
+The warehouse loses its internet connection. Staff can still scan the label, check
+the shipment and find RC-047 on their own servers.
 
-If you need support, grant temporary access to one project with private values hidden.
-See which files were opened and end the session at any time.
+For on-site support, your team can share a screen or send a diagnostic report that
+excludes document content.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/private-mobile.svg">
+  <img src="./assets/private.svg" width="100%" alt="With the internet disconnected, warehouse staff scan a carton, review the order and find RC-047 locally.">
+</picture>
 
 </details>
+
+<details>
+<summary><strong>Give support temporary access to a hosted project</strong></summary>
+
+On the hosted service, give support read-only access to one project for 15 minutes.
+The receipt shows the balance while the account holder and number stay hidden.
+Check which files support opened and end the session early.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/support-mobile.svg">
+  <img src="./assets/support.svg" width="100%" alt="A hosted support session shows a masked receipt. The access log records the file being opened and the owner ending the session.">
+</picture>
+
+</details>
+
+<details>
+<summary><strong>Preserve the claim until the dispute closes</strong></summary>
+
+Place RC-047 on legal hold. New evidence that matches the hold stays with the case.
+When the dispute closes and the hold is released, a pending deletion request can resume.
+A signed certificate records what was removed and when the last backup expires.
+Unconfirmed requests to other systems stay visible.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/vault-mobile.svg">
+  <img src="./assets/vault.svg" width="100%" alt="A safe protects the RC-047 file. The hold is released after the dispute closes and the completed deletion receives a signed certificate.">
+</picture>
+
+</details>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/closing-mobile.svg">
+  <img src="./assets/closing.svg" width="100%" alt="Every detail counts. The Raccura raccoon waves as the order review ends.">
+</picture>

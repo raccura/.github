@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="551" viewBox="0 0 420 551" role="img" aria-labelledby="title desc">
+  <title id="title">Temporary access to one hosted project</title>
+  <desc id="desc">The customer allows read-only masked access for up to 15 minutes. The activity log shows that the RC-047 receipt was opened, then the customer ends the session early.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .part1 { animation: part1 10s ease-in-out infinite;  }
+      .part2 { animation: part2 10s ease-in-out infinite;  }
+      .part3 { animation: part3 10s ease-in-out infinite;  }
+      .part4 { animation: part4 10s ease-in-out infinite;  }
+      .part5 { animation: part5 10s ease-in-out infinite;  }
+    }
+    @keyframes part1 { 0%,18%{transform:rotate(-105deg)}65%,97%{transform:rotate(0deg)}100%{transform:rotate(-105deg)} }
+    @keyframes part2 { 0%,14%{stroke-dashoffset:138} 34%{stroke-dashoffset:69} 47%{stroke-dashoffset:69} 65%,97%{stroke-dashoffset:0}100%{stroke-dashoffset:138} }
+    @keyframes part3 { 0%,7%{opacity:0;transform:translateY(6px)} 12%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part4 { 0%,33%{opacity:0;transform:translateY(6px)} 38%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part5 { 0%,62%{opacity:0;transform:translateY(6px)} 67%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+  </style>
+  <defs>
+    <linearGradient id="sheet" x1="0" x2=".9" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#ede7d5"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#314c2d"/><stop offset="1" stop-color="#10171c"/></radialGradient>
+    <pattern id="points" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r=".85" fill="#b6deb1" opacity=".17"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="420" height="551" fill="#10171c" rx="16" stroke="none" stroke-width="1"/>
+  <text x="28" y="46" style="font-family:Arial, sans-serif;font-size:25px;font-weight:700;fill:#f1f5f4;text-anchor:start">Hosted support</text>
+<text x="394" y="45" style="font-family:Consolas, monospace;font-size:18px;font-weight:600;fill:#afc2c8;text-anchor:end">RC-047</text>
+<path d="M26 68H394" stroke="#35464b" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(47 93)" ><rect x="0" y="0" width="308" height="187" fill="url(#sheet)" rx="8" stroke="none" stroke-width="1"/><text x="17" y="36" style="font-family:Arial, sans-serif;font-size:22px;font-weight:700;fill:#212a2f;text-anchor:start">Payment receipt</text>
+<path d="M17 51H290" stroke="#b9b6a3" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="17" y="82" style="font-family:Arial, sans-serif;font-size:18px;font-weight:400;fill:#212a2f;text-anchor:start">Account holder</text>
+<rect x="161" y="65" width="129" height="20" fill="#212a2f" rx="4" stroke="none" stroke-width="1"/><text x="17" y="118" style="font-family:Arial, sans-serif;font-size:18px;font-weight:400;fill:#212a2f;text-anchor:start">Account no.</text>
+<rect x="161" y="101" width="129" height="20" fill="#212a2f" rx="4" stroke="none" stroke-width="1"/><path d="M17 139H290" stroke="#b9b6a3" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="17" y="169" style="font-family:Arial, sans-serif;font-size:19px;font-weight:700;fill:#212a2f;text-anchor:start">Balance due</text>
+<text x="290" y="169" style="font-family:Arial, sans-serif;font-size:22px;font-weight:700;fill:#346016;text-anchor:end">€900</text>
+<g transform="translate(307 5)" ><circle cx="0" cy="0" r="34" fill="#10191d" stroke="#ade765" stroke-width="2"/><circle cx="0" cy="0" r="27" fill="#24352b" stroke="#607867" stroke-width="1"/><path d="M0 -21V-18M-21 0H-18M0 18V21M18 0H21" stroke="#eaf6d9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 0L-10 -4" stroke="#f1f5f4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g class="part1"><path d="M0 0V-14" stroke="#ade765" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><circle cx="0" cy="0" r="3" fill="#ade765" stroke="none" stroke-width="1"/></g><g transform="translate(15 219)" ><rect x="-10" y="-1" width="20" height="15" fill="none" rx="3" stroke="#8edbdc" stroke-width="2.1"/><path d="M-6 -1V-7a6 6 0 1 1 12 0V-1M0 5V9" stroke="#8edbdc" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="40" y="225" style="font-family:Arial, sans-serif;font-size:18px;font-weight:500;fill:#afc2c8;text-anchor:start">Read only · Private fields hidden</text>
+</g><g transform="translate(37 348)" ><path d="M15 11V147" stroke="#35464b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g class="part2"><path d="M15 11V147" stroke="#ade765" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="138"/></g><circle cx="15" cy="11" r="11" fill="#10171c" stroke="#35464b" stroke-width="2"/><g class="part3"><circle cx="15" cy="11" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(15 11)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="45" y="17" style="font-family:Arial, sans-serif;font-size:22px;font-weight:700;fill:#f1f5f4;text-anchor:start">Access granted</text>
+<text x="45" y="42" style="font-family:Arial, sans-serif;font-size:18px;font-weight:400;fill:#afc2c8;text-anchor:start">One project · 15 min limit</text>
+</g><circle cx="15" cy="79" r="11" fill="#10171c" stroke="#35464b" stroke-width="2"/><g class="part4"><circle cx="15" cy="79" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(15 79)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="45" y="85" style="font-family:Arial, sans-serif;font-size:22px;font-weight:700;fill:#f1f5f4;text-anchor:start">Receipt opened</text>
+<text x="45" y="110" style="font-family:Arial, sans-serif;font-size:18px;font-weight:400;fill:#afc2c8;text-anchor:start">Recorded in the access log</text>
+</g><circle cx="15" cy="147" r="11" fill="#10171c" stroke="#35464b" stroke-width="2"/><g class="part5"><circle cx="15" cy="147" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(15 147)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="45" y="153" style="font-family:Arial, sans-serif;font-size:22px;font-weight:700;fill:#ade765;text-anchor:start">Session ended</text>
+<text x="45" y="178" style="font-family:Arial, sans-serif;font-size:18px;font-weight:400;fill:#afc2c8;text-anchor:start">Access revoked by the owner</text>
+</g></g>
+</svg>

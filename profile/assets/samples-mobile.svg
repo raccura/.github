@@ -14,8 +14,8 @@
       .part9 { animation: part9 11s ease-in-out infinite;  }
       .part10 { animation: part10 11s ease-in-out infinite;  }
     }
-    @keyframes part1 { 0%,3% {transform:translateX(138px)} 19%,96% {transform:translateX(0)} 100%{transform:translateX(138px)} }
-    @keyframes part2 { 0%,3% {transform:translateX(69px)} 19%,96% {transform:translateX(0)} 100%{transform:translateX(69px)} }
+    @keyframes part1 { 0%,3% {transform:translateX(55px)} 19%,96% {transform:translateX(0)} 100%{transform:translateX(55px)} }
+    @keyframes part2 { 0%,3% {transform:translateX(43px)} 19%,96% {transform:translateX(0)} 100%{transform:translateX(43px)} }
     @keyframes part3 { 0%,25%{transform:scaleX(0)} 32%,98%{transform:scaleX(1)} 100%{transform:scaleX(0)} }
     @keyframes part4 { 0%,38%{transform:scaleX(0)} 45%,98%{transform:scaleX(1)} 100%{transform:scaleX(0)} }
     @keyframes part5 { 0%,51%{transform:scaleX(0)} 58%,98%{transform:scaleX(1)} 100%{transform:scaleX(0)} }

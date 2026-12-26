@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="380" viewBox="0 0 840 380" role="img" aria-labelledby="title desc">
+  <title id="title">Warehouse review without an internet connection</title>
+  <desc id="desc">At the warehouse, a label on a carton is scanned. The order passes review and a local search finds RC-047 while the internet is disconnected.</desc>
+  <style>
+    text { font: 21px Arial, sans-serif; fill: #e6edf3 }
+    .heading { font-size: 28px; font-weight: bold }
+    .muted { fill: #bdcbd0; font-size: 19px }
+    .lime { fill: #ade765; font-weight: bold }
+    .label { fill: #202825; font-size: 12px; font-weight: bold }
+    .wire { fill: none; stroke-linecap: round; stroke-linejoin: round }
+    .icon { fill: none; stroke: #ade765; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round }
+    .beam, .cursor { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .beam { animation: read 10s ease-in-out infinite }
+      .scanner { animation: scanned 10s ease-in-out infinite }
+      .review { animation: approved 10s ease-out infinite }
+      .found { animation: located 10s ease-out infinite }
+      .cursor { animation: point 10s ease-in-out infinite }
+      .path { animation: progress 10s ease-in-out infinite }
+      .lens { animation: seek 10s ease-in-out infinite }
+    }
+    @keyframes read {
+      0%,4%,30%,100% { opacity: 0; transform: translateY(-12px) }
+      8% { opacity: 1; transform: translateY(-12px) }
+      20% { opacity: 1; transform: translateY(11px) }
+      27% { opacity: 1; transform: translateY(-9px) }
+    }
+    @keyframes scanned { 0%,22%,100% { opacity: 0 } 28%,96% { opacity: 1 } }
+    @keyframes approved { 0%,44%,100% { opacity: 0 } 50%,96% { opacity: 1 } }
+    @keyframes located { 0%,66%,100% { opacity: 0 } 73%,96% { opacity: 1 } }
+    @keyframes point {
+      0%,32%,57%,100% { opacity: 0; transform: translate(7px,9px) }
+      38%,43% { opacity: 1; transform: translate(0) }
+      46% { opacity: 1; transform: translateY(2px) }
+    }
+    @keyframes progress { 0%,26%,100% { stroke-dashoffset: 100 } 40%,50% { stroke-dashoffset: 50 } 65%,96% { stroke-dashoffset: 0 } }
+    @keyframes seek { 0%,53%,100% { transform: translate(0) } 57% { transform: translate(-3px,-3px) } 63% { transform: translate(4px,-3px) } 68%,96% { transform: translate(0) } }
+  </style>
+  <defs>
+    <linearGradient id="floor" x2=".95" y2="1">
+      <stop stop-color="#29363b"/><stop offset="1" stop-color="#617575"/>
+    </linearGradient>
+    <linearGradient id="cladding" x2="0" y2="1">
+      <stop stop-color="#58706f"/><stop offset="1" stop-color="#293a40"/>
+    </linearGradient>
+    <linearGradient id="kraft">
+      <stop stop-color="#f8d798"/><stop offset="1" stop-color="#d9a465"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r=".9" fill="#364743"/>
+    </pattern>
+    <g id="crate">
+      <path fill="#d6a56b" d="M-20 -10V-33L0 -23V0Z"/>
+      <path fill="#ae7747" d="M0 -23L20 -33V-10L0 0Z"/>
+      <path fill="#efce93" d="M-20 -33L0 -43L20 -33L0 -23Z"/>
+      <path fill="#ffe3aa" d="M-11 -28.5L9 -38.5L13 -36.5L-7 -26.5V-20L-11 -22Z"/>
+      <path d="M3 -21L14 -26.5V-20L3 -14.5Z" fill="#eee9dc"/>
+      <path d="M5 -20V-17M7 -21V-18M10 -22.5V-19.5M11 -23V-20" stroke="#42433d"/>
+    </g>
+    <g id="row">
+      <use href="#crate" x="100" y="-50"/>
+      <use href="#crate" x="55" y="-27.5"/>
+      <use href="#crate" x="10" y="-5"/>
+      <path d="M-12 -16L10 -5L138 -69V-64L10 0L-12 -11Z" fill="#f5ac61"/>
+      <path d="M10 -4L138 -68" stroke="#fbd18b" stroke-width="1.3"/>
+    </g>
+    <g id="done">
+      <circle r="12" fill="#ade765"/>
+      <path class="wire" d="M-5 0L-1 4L6 -4" stroke="#16321b" stroke-width="2.7"/>
+    </g>
+  </defs>
+  <rect width="840" height="380" rx="16" fill="#10171c"/>
+  <g transform="translate(7 17) scale(1.07)">
+    <rect x="7" y="8" width="405" height="302" fill="url(#dots)" rx="20"/>
+    <path fill="#080d10" opacity=".62" d="M21 224L206 133L404 228L216 320Z"/>
+    <path fill="#294047" stroke="#5d7576" d="M24 205L203 115L397 212V224L218 313L24 216Z"/>
+    <path fill="#1c2e35" d="M218 301L396 212V223L218 312Z"/>
+    <path fill="url(#floor)" stroke="#758c87" d="M24 204L203 115L397 212L218 301Z"/>
+    <path fill="#283c43" d="M24 205V104L203 14V115Z"/>
+    <path fill="url(#cladding)" d="M203 14L397 111V212L203 115Z"/>
+    <path d="M24 205V104L203 14L397 111V212M203 14V115" fill="none" stroke="#728b8a" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M24 103L203 13L397 110" fill="none" stroke="#a2b6af" stroke-width="2"/>
+    <g transform="matrix(1 .5 0 1 203 13)">
+      <path d="M9 5V100M20 5V100M31 5V100M42 5V100M53 5V100M64 5V100M75 5V100M86 5V100M97 5V100M108 5V100M119 5V100M130 5V100M141 5V100M152 5V100M163 5V100M174 5V100M185 5V100" stroke="#203137" opacity=".42" stroke-width="2"/>
+      <rect x="12" y="17" width="58" height="32" fill="#273b41" stroke="#8da49d" stroke-width="2"/>
+      <path d="M15 20H67V46H15Z" fill="#8eb9b6"/>
+      <path d="M25 20H43L29 46H15ZM50 20H63L51 46H37Z" fill="#c4deda" opacity=".64"/>
+      <path d="M41 19V47M14 33H69" stroke="#42585c" stroke-width="3"/>
+      <rect x="95" y="20" width="78" height="82" fill="#15252d" stroke="#849992" stroke-width="2"/>
+      <rect x="101" y="26" width="66" height="76" fill="url(#cladding)"/>
+      <path d="M101 29H167M101 37H167M101 45H167M101 53H167M101 61H167M101 69H167M101 77H167M101 85H167M101 93H167" stroke="#819795" stroke-width="2"/>
+      <path d="M101 30H167M101 38H167M101 46H167M101 54H167M101 62H167M101 70H167M101 78H167M101 86H167M101 94H167" stroke="#15252d"/>
+      <rect x="115" y="9" width="38" height="5" rx="2" fill="#eefee9"/>
+    </g>
+    <path d="M286 162L272 155V164L286 171Z M287 170L319 186L376 214L385 209L298 165Z" fill="#1b2a30"/>
+    <path d="M286 140V160M381 187V207" class="wire" stroke="#f2c267" stroke-width="6"/>
+    <path d="M286 144V149M381 191V196" stroke="#25353b" stroke-width="6"/>
+    <path d="M27 205L81 228L220 158L195 125Z" fill="#19262b" opacity=".7"/>
+    <g transform="translate(42 204)">
+      <path d="M-10 -96V-9L14 3M117 -160V-73L139 -62" stroke="#819d99" stroke-width="4" fill="none"/>
+      <path d="M-10 -96L117 -160L139 -149L12 -85Z" fill="#768e8c"/>
+      <path d="M-9 -95L12 -85V0L-9 -10ZM-9 -95L12 -33L-9 -10" fill="none" stroke="#a3b6aa" stroke-width="2"/>
+      <use href="#row" y="-5"/>
+      <use href="#row" y="-47"/>
+      <path d="M12 -87V0M74 -118V-29M139 -150V-62" stroke="#8ba3a3" stroke-width="4"/>
+      <path d="M10 -85L140 -150" stroke="#c0cfc0" stroke-width="3"/>
+      <path d="M11 -86V0M73 -117V-31M138 -149V-63" stroke="#b3cbc6" stroke-width="1.2"/>
+    </g>
+    <path d="M86 213L205 154L344 223M94 222L86 218M307 247L349 226" class="wire" stroke-width="2" stroke="#f8d38e" stroke-dasharray="9 6"/>
+    <g transform="translate(286 231)">
+      <path fill="#1d3035" d="M-65 -7L-8 17L53 -12L-2 -36Z"/>
+      <path fill="#829698" stroke="#203038" stroke-width="1.4" d="M-55 -62H-48V-16L-55 -13ZM3 -34H10V12L3 16ZM44 -55H51V-9L44 -5Z"/>
+      <path d="M-55 -35L7 -5L48 -25" class="wire" stroke="#647878" stroke-width="4"/>
+      <path d="M-64 -66L-11 -92L62 -56L8 -29L-64 -65V-58L8 -22L62 -49V-56" fill="#ae895c" stroke="#534738" stroke-width="1.5"/>
+      <path d="M-64 -66L-11 -92L62 -56L8 -29Z" fill="#f0c587" stroke="#ffe1a4"/>
+      <path d="M-17 -62L-2 -69L28 -55L12 -48Z" fill="#344853"/>
+      <path d="M4 -59V-87" stroke="#1a262e" stroke-width="8"/>
+      <g transform="matrix(1 .38 0 1 -26 -119)">
+        <rect x="4" y="-4" width="75" height="55" rx="5" fill="#172a2d" stroke="#7b9595" stroke-width="2"/>
+        <rect width="75" height="55" rx="5" fill="#0d181d" stroke="#a3b7ab" stroke-width="2"/>
+        <rect x="6" y="6" width="63" height="41" rx="2" fill="#203831"/>
+        <circle cx="37" cy="51" r="1.6" fill="#ade765"/>
+        <g class="scanner">
+          <path d="M14 16H28M14 25H34M14 34H24" stroke="#bfdfd1" class="wire" stroke-width="3.5"/>
+          <circle cx="51" cy="27" r="12" fill="#1e3425" stroke="#ade765" stroke-width="1.4"/>
+        </g>
+        <path class="icon review" d="M45 27L50 32L58 22" style="stroke-width:3"/>
+        <path class="cursor" d="M47 29L50 43L53 39L58 45L61 42L56 36L62 35Z" fill="#fff" stroke="#192823"/>
+      </g>
+      <path d="M-40 -60L-27 -66L13 -46L0 -39Z" fill="#263e44"/>
+      <path d="M-33 -60L1 -43M-29 -62L5 -45" stroke="#829c9c" stroke-width="2" stroke-dasharray="2 1"/>
+    </g>
+    <g transform="translate(177 272)">
+      <path fill="#203235" opacity=".7" d="M-81 -20L-6 14L94 -34L23 -67Z"/>
+      <path fill="#243c41" stroke="#b0c6bc" stroke-width="1.3" d="M-66 -24L13 -64L76 -33V-25L-4 15L-66 -16Z"/>
+      <path fill="#607275" stroke="#98aca6" d="M-66 -24L13 -64L76 -33L-4 7Z"/>
+      <path d="M-56 -23L-3 2M-42 -30L11 -5M-28 -37L25 -12M-14 -44L39 -19M0 -51L53 -26M14 -58L67 -33" stroke="#aab6ad" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-50 -29V-93L0 -68V-4Z" fill="url(#kraft)" stroke="#a57742"/>
+      <path d="M0 -68L50 -93V-29L0 -4Z" fill="#b77941" stroke="#9c6537"/>
+      <path d="M-50 -93L0 -118L50 -93L0 -68Z" fill="#ffdfa3" stroke="#edc382"/>
+      <path d="M-33 -85L18 -110L33 -102L-17 -77V-61L-33 -69Z" fill="#cf9953"/>
+      <path d="M-25 -81L26 -106" stroke="#976434" stroke-width="1.2"/>
+      <path d="M-45 -77L-38 -73M-46 -73L-39 -69M-45 -69L-42 -67" stroke="#865b36"/>
+      <g transform="matrix(1 -.5 0 1 3 -58)">
+        <rect x="0" y="0" width="44" height="42" rx="2" fill="#fefcee"/>
+        <text x="22" y="15" class="label" text-anchor="middle">RC-047</text>
+        <path d="M4 21V37M7 21V37M9 21V37M13 21V37M17 21V37M20 21V37M24 21V37M26 21V37M28 21V37M33 21V37M38 21V37M40 21V37" stroke="#182222" stroke-width="1.4"/>
+        <path class="beam wire" d="M-2 28H46" stroke="#8fe033" stroke-width="3.5"/>
+      </g>
+      <path class="icon scanner" d="M5 -64L-1 -61V-53M38 -80L51 -86V-78M51 -45V-38L43 -34M0 -20V-12L9 -16"/>
+      <g transform="matrix(1 .5 0 1 -40 -59)">
+        <path d="M0 20V0M-5 5L0 0L5 5M16 20V0M11 5L16 0L21 5M-5 25H21" stroke="#815e37" stroke-width="2.5" class="wire"/>
+      </g>
+    </g>
+    <g transform="translate(318 247)" class="found">
+      <path d="M-51 -23H50Q61 -23 61 -12V13Q61 24 50 24H-26L-40 36V24H-51Q-62 24 -62 13V-12Q-62 -23 -51 -23Z" fill="#213823" stroke="#ade765" stroke-width="2"/>
+      <path class="icon" d="M-46 0L-41 5L-30 -6"/>
+      <text class="lime" x="-20" y="7" style="font-size:20px">RC-047</text>
+    </g>
+  </g>
+  <g transform="translate(457 65)">
+    <text class="heading">On-site warehouse</text>
+    <g transform="translate(16 31)" class="wire" stroke="#ffcf83" stroke-width="2.2">
+      <path d="M-15 -5Q0 -18 15 -5M-10 1Q0 -8 10 1M-5 7Q0 2 5 7M0 12h.1"/>
+      <path d="M-14 -13L13 12" stroke="#10171c" stroke-width="6"/>
+      <path d="M-14 -13L13 12"/>
+    </g>
+    <text class="muted" x="46" y="38">Internet disconnected</text>
+    <g transform="translate(19 97)">
+      <path d="M0 0V150" stroke="#46645a" stroke-width="2.4"/>
+      <path class="path" d="M0 0V150" stroke="#ade765" stroke-width="2.4" stroke-dasharray="100" pathLength="100"/>
+      <g transform="translate(0 0)">
+        <circle r="20" fill="#1d302e" stroke="#52705c" stroke-width="1.7"/>
+        <path class="icon" d="M-11 -4V-10H-5M5 -10H11V-4M-11 4V10H-5M5 10H11V4M-8 0H8"/>
+        <text x="40" y="7" style="font-size:23px;font-weight:bold">Scan the label</text>
+        <circle cx="305" r="11" fill="#17252a" stroke="#617b72" stroke-width="1.5"/>
+        <g class="scanner"><use href="#done" x="305"/></g>
+      </g>
+      <g transform="translate(0 75)">
+        <circle r="20" fill="#1d302e" stroke="#52705c" stroke-width="1.7"/>
+        <path class="icon" d="M-8 -11H8V11H-8ZM-4 0L-1 3L5 -4"/>
+        <text x="40" y="7" style="font-size:23px;font-weight:bold">Review the order</text>
+        <circle cx="305" r="11" fill="#17252a" stroke="#617b72" stroke-width="1.5"/>
+        <g class="review"><use href="#done" x="305"/></g>
+      </g>
+      <g transform="translate(0 150)">
+        <circle r="20" fill="#1d302e" stroke="#52705c" stroke-width="1.7"/>
+        <g class="lens"><circle class="icon" cx="-2" cy="-2" r="8"/><path class="icon" d="M4 4L11 11"/></g>
+        <text x="40" y="7" style="font-size:23px;font-weight:bold">Find RC-047 locally</text>
+        <circle cx="305" r="11" fill="#17252a" stroke="#617b72" stroke-width="1.5"/>
+        <g class="found"><use href="#done" x="305"/></g>
+      </g>
+    </g>
+  </g>
+</svg>

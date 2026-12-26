@@ -13,7 +13,7 @@
     }
     @keyframes part1 { 0%,25%{opacity:1;transform:scaleY(1)} 40%,96%{opacity:0;transform:scaleY(.05)} 100%{opacity:1;transform:scaleY(1)} }
     @keyframes part2 { 0%,37%{opacity:0;transform:translateY(6px)} 42%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
-    @keyframes part3 { 0%,4%{opacity:0;transform:translateX(0)} 6%{opacity:1} 72%{opacity:1} 74%,100%{opacity:0;transform:translateX(366px)} }
+    @keyframes part3 { 0%,44%{opacity:0;transform:translateX(0)} 46%{opacity:1} 89%{opacity:1} 91%,100%{opacity:0;transform:translateX(366px)} }
     @keyframes part4 { 0%,0%, 33%,100%{opacity:0} 3%,30%{opacity:1} }
     @keyframes part5 { 0%,32%{opacity:0;transform:translateY(6px)} 37%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
     @keyframes part6 { 0%,46%{opacity:0;transform:translateY(6px)} 51%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
