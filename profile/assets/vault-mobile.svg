@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="550" viewBox="0 0 420 550" role="img" aria-labelledby="title desc">
+  <title id="title">The life of claim file RC-047</title>
+  <desc id="desc">A safe protects the claim file under legal hold. After the dispute closes, the hold is released. The deletion request is completed and a signed deletion certificate is issued.</desc>
+  <style>
+    text { font: 20px Arial,sans-serif; fill:#e6edf3 }
+    .heading { font-size:24px; font-weight:bold }
+    .green { fill:#ade765; font-weight:bold }
+    .icon { fill:none; stroke:#b7ec7b; stroke-width:2.3; stroke-linejoin:round; stroke-linecap:round }
+    .folder { opacity:0 }
+    .sign { stroke-dasharray:175; stroke-dashoffset:0 }
+    .line { stroke-dasharray:168; stroke-dashoffset:0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .turn { animation:turn 12s ease-in-out infinite }
+      .led { animation:led 12s ease-in-out infinite }
+      .folder { animation:file 12s ease-in-out infinite }
+      .proof { animation:print 12s ease-in-out infinite }
+      .stamp { animation:seal 12s ease-out infinite }
+      .sign { animation:write 12s ease-in-out infinite }
+      .line { animation:flow 12s ease-in-out infinite }
+      .step0 { animation:step0 12s ease-in-out infinite }
+      .step1 { animation:step1 12s ease-in-out infinite }
+      .step2 { animation:step2 12s ease-in-out infinite }
+      .step3 { animation:step3 12s ease-in-out infinite }
+    }
+    @keyframes turn {
+      0%,4%,100% { transform:rotate(0) }
+      16%,24% { transform:rotate(203deg) }
+      33%,35% { transform:rotate(86deg) }
+      42%,97% { transform:rotate(0) }
+    }
+    @keyframes led { 0%,7%,42%,100% { opacity:0 } 10%,36% { opacity:1 } }
+    @keyframes file {
+      0%,59%,100% { opacity:0; transform:translateY(21px) }
+      8%,44% { opacity:1; transform:translateY(0) }
+      55% { opacity:0; transform:translateY(-31px) }
+    }
+    @keyframes print {
+      0%,55%,100% { opacity:0; transform:translate(12px,19px) }
+      64%,96% { opacity:1; transform:translate(0,0) }
+    }
+    @keyframes write { 0%,64%,100% { stroke-dashoffset:175 } 76%,97% { stroke-dashoffset:0 } }
+    @keyframes seal {
+      0%,75%,100% { opacity:0; transform:scale(1.6) }
+      79% { opacity:1; transform:scale(.87) }
+      82%,96% { opacity:1; transform:scale(1) }
+    }
+    @keyframes flow {
+      0%,14%,100% { stroke-dashoffset:168 }
+      33%,40% { stroke-dashoffset:112 }
+      54%,63% { stroke-dashoffset:56 }
+      77%,96% { stroke-dashoffset:0 }
+    }
+    @keyframes step0 { 0%,6%,100% { opacity:.6 } 10%,96% { opacity:1 } }
+    @keyframes step1 { 0%,31%,100% { opacity:.6 } 35%,96% { opacity:1 } }
+    @keyframes step2 { 0%,52%,100% { opacity:.6 } 56%,96% { opacity:1 } }
+    @keyframes step3 { 0%,75%,100% { opacity:.6 } 79%,96% { opacity:1 } }
+  </style>
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#38502e" stop-opacity=".85"/><stop offset=".68" stop-color="#253f32" stop-opacity=".44"/><stop offset="1" stop-color="#203d2a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#263842"/><stop offset=".12" stop-color="#1d2d33"/>
+      <stop offset=".82" stop-color="#384a53"/><stop offset="1" stop-color="#4c6264"/>
+    </linearGradient>
+    <linearGradient id="base" x1=".2" y1="0" x2=".76" y2="1">
+      <stop stop-color="#a7bdbb"/><stop offset=".02" stop-color="#7d908e"/>
+      <stop offset=".32" stop-color="#546e73"/><stop offset=".71" stop-color="#365057"/><stop offset="1" stop-color="#26393d"/>
+    </linearGradient>
+    <linearGradient id="door" x1=".12" y1="0" x2=".65" y2="1">
+      <stop stop-color="#819693"/><stop offset=".34" stop-color="#5d747a"/><stop offset=".71" stop-color="#455c63"/><stop offset="1" stop-color="#36494e"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2=".26">
+      <stop stop-color="#a9c0b7"/><stop offset=".32" stop-color="#879d97"/>
+      <stop offset=".35" stop-color="#849b95"/><stop offset="1" stop-color="#586d71"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1=".14" y1="0" x2=".81" y2="1">
+      <stop stop-color="#f6ffef"/><stop offset=".15" stop-color="#a3b5b6"/><stop offset=".35" stop-color="#d1dcda"/>
+      <stop offset=".55" stop-color="#70858b"/><stop offset=".76" stop-color="#c4d4d0"/><stop offset="1" stop-color="#5c737b"/>
+    </linearGradient>
+    <linearGradient id="cylinder">
+      <stop stop-color="#203338"/><stop offset=".16" stop-color="#6f8386"/><stop offset=".31" stop-color="#baccc9"/>
+      <stop offset=".5" stop-color="#839a9e"/><stop offset=".74" stop-color="#445963"/><stop offset="1" stop-color="#0c1b21"/>
+    </linearGradient>
+    <linearGradient id="page" x1=".2" y1="0" x2=".9" y2="1">
+      <stop stop-color="#fffdf6"/><stop offset="1" stop-color="#e6e3cd"/>
+    </linearGradient>
+    <linearGradient id="file" x1=".15" y1="0" x2=".8" y2="1">
+      <stop stop-color="#ffe9a9"/><stop offset=".55" stop-color="#f2c978"/><stop offset="1" stop-color="#d99a47"/>
+    </linearGradient>
+    <linearGradient id="seal" x1=".1" y1=".1" x2=".9" y2=".95">
+      <stop stop-color="#d8fc8f"/><stop offset=".5" stop-color="#a6df63"/><stop offset="1" stop-color="#65973e"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#a2d483" opacity=".14"/>
+    </pattern>
+    <g id="hinge">
+      <rect x="-4" y="-24" width="25" height="54" fill="#0a1619" opacity=".6" rx="7"/>
+      <rect x="0" y="-25" width="18" height="51" rx="6" fill="url(#cylinder)" stroke="#25343a"/>
+      <ellipse cx="9" cy="-23" rx="8" ry="2.5" fill="#b0c4c0"/>
+      <path d="M0-4H18M0 4H18" stroke="#111d21" stroke-width="2.5"/>
+      <path d="M0-2H18M0 6H18" stroke="#b5cecf" stroke-opacity=".65"/>
+    </g>
+    <g id="screw">
+      <circle cy="1" r="5" fill="#1d2b2d"/><circle r="4" fill="url(#chrome)"/>
+      <path d="M-2 2 2-2" stroke="#3f5255" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <path id="arms" d="M0-47V47M-41-23 41 23M-41 23 41-23" fill="none" stroke-linecap="round"/>
+  </defs>
+  <rect x="2" y="3" width="416" height="544" rx="16" fill="#10171c" stroke="#405044"/>
+  <g transform="translate(69 -8) scale(.69)">
+    <ellipse cx="206" cy="195" rx="201" ry="191" fill="url(#glow)"/>
+    <rect x="34" y="35" width="334" height="327" fill="url(#dots)"/>
+    <path d="m35 322 111-57 220 39-110 65Z" fill="#091314" opacity=".89"/>
+    <path d="m54 300 35 4v17l-14 7-21-5Zm149 37 35 4v12l-13 7-22-5Zm117-53 21-8v19l-13 7-8-2Z" fill="#101919" stroke="#30403c"/>
+    <path d="M54 310 75 314V328L54 323ZM203 342 225 347V360L203 355Z" fill="#364844"/>
+    <path d="M47 82 130 35Q137 31 147 33L334 70Q350 72 350 89V286Q350 298 340 304L251 354 149 262Z" fill="url(#side)" stroke="#19292c" stroke-width="1.5"/>
+    <path d="m47 82 83-47q7-4 17-2l187 37q8 1 12 7l-92 53Z" fill="url(#top)"/>
+    <path d="m62 77 76-42 188 37M251 130 343 79" fill="none" stroke="#d6e9db" stroke-opacity=".52" stroke-width="1.5"/>
+    <path d="m268 139 70-39v178l-70 39Z" stroke="#819598" stroke-opacity=".3" fill="#1b3038" fill-opacity=".35"/>
+    <path d="m283 154 38-21m-38 31 38-21m-38 31 38-21" stroke="#111f23" stroke-width="4" stroke-linecap="round"/>
+    <path d="m283 156 38-21m-38 31 38-21m-38 31 38-21" stroke="#a4beb9" stroke-opacity=".36" stroke-width="1.4" stroke-linecap="round"/>
+    <g transform="matrix(1 .2 0 1 40 79)">
+      <rect width="218" height="232" rx="16" fill="url(#base)" stroke="#73878b" stroke-width="1.4"/>
+      <path d="M1 195V17Q1 1 17 1H200Q214 1 217 15" stroke="#cfdfd9" stroke-width="1.6" fill="none"/>
+      <rect x="15" y="15" width="188" height="202" rx="11" fill="#101a1f" stroke="#839693" stroke-width="1.6"/>
+      <rect x="22" y="22" width="174" height="188" rx="7" fill="url(#door)" stroke="#405354" stroke-width="2"/>
+      <path d="M22 199V30Q22 22 30 22H189" stroke="#b6c5bf" stroke-width="2.4" fill="none"/>
+      <path d="M25 209H186Q195 209 195 199V27" stroke="#1f3037" stroke-width="2.6" fill="none"/>
+      <rect x="30" y="30" width="158" height="171" rx="5" fill="none" stroke="#34484b" opacity=".7"/>
+      <use xlink:href="#screw" x="41" y="41"/><use xlink:href="#screw" x="175" y="41"/>
+      <use xlink:href="#screw" x="41" y="190"/><use xlink:href="#screw" x="175" y="190"/>
+      <use xlink:href="#hinge" x="8" y="56"/><use xlink:href="#hinge" x="8" y="177"/>
+      <rect x="89" y="34" width="37" height="12" rx="6" fill="#19282e" stroke="#879b94" stroke-width="1.3"/>
+      <rect x="94" y="38" width="27" height="4" rx="2" fill="#bdf36e"/>
+      <rect class="led" x="94" y="38" width="27" height="4" rx="2" fill="#ffd171" opacity="0"/>
+      <g transform="translate(106 114)">
+        <circle cy="6" r="62" fill="#152329" opacity=".48"/>
+        <circle r="61" fill="#3e4d50" stroke="#26393f" stroke-width="3"/>
+        <circle r="59" fill="#36464b" stroke="url(#chrome)" stroke-width="4"/>
+        <circle r="48" fill="#1e2d33" stroke="#102027" stroke-width="3"/>
+        <path d="M-4-64H4L0-55Z" fill="#c1f084"/>
+        <g class="turn">
+          <circle r="53.4" fill="none" stroke="#e2e9e2" stroke-opacity=".8" stroke-width="4.5" stroke-dasharray="1.39 5.6"/>
+          <circle r="53.4" fill="none" stroke="#e2e9e2" stroke-width="6" stroke-dasharray="2.1 25.86"/>
+          <circle cy="7" r="44" fill="none" stroke="#081518" stroke-width="11" opacity=".67"/>
+          <use xlink:href="#arms" y="6" stroke="#081518" stroke-width="10" opacity=".8"/>
+          <use xlink:href="#arms" stroke="#1e3034" stroke-width="13"/>
+          <use xlink:href="#arms" stroke="url(#chrome)" stroke-width="9"/>
+          <circle r="45" fill="none" stroke="#17252a" stroke-width="13"/>
+          <circle r="45" fill="none" stroke="url(#chrome)" stroke-width="9"/>
+          <path d="M-46 0A46 46 0 0 1 0-46" fill="none" stroke="#ecf7ec" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cy="-45" r="4.5" fill="#bdfa71" stroke="#36503c" stroke-width="1.5"/>
+          <circle cy="3" r="20" fill="#212d32"/>
+          <circle r="19" fill="url(#chrome)" stroke="#1c292d" stroke-width="1.5"/>
+          <circle r="13" fill="#405555" stroke="#13232a" stroke-width="1.5"/>
+          <path d="m-8-5 8-5 8 5V5L0 10-8 5Z" fill="url(#chrome)"/>
+        </g>
+      </g>
+      <path d="M78 189H135" stroke="#1e353c" stroke-width="6" stroke-linecap="round"/>
+      <path d="M78 192H135" stroke="#749092" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(195 211) rotate(-9 101 77)">
+      <g class="folder">
+        <path d="M3 134V15Q3 7 12 7H67L87 26H183Q193 26 193 36L184 139Z" fill="#b58239" stroke="#ffd787" stroke-width="2"/>
+        <rect x="26" y="24" width="147" height="109" rx="3" fill="#b5d0be" transform="rotate(4 98 78)"/>
+        <rect x="15" y="22" width="159" height="111" rx="3" fill="#fffaed" transform="rotate(-3 94 74)"/>
+        <path d="m26 35 72-4m-72 12 103-5" stroke="#9fa69c" stroke-width="3"/>
+        <path d="M1 56Q0 49 8 49H188Q196 49 195 57L183 137Q182 145 173 145H23Q14 145 13 137Z" fill="url(#file)" stroke="#ffdfa0" stroke-width="2"/>
+        <path d="M20 134H177" stroke="#c18231" stroke-width="2"/>
+        <rect x="33" y="70" width="131" height="44" rx="4" fill="#fffae9" stroke="#bf8d48" stroke-width="1.5"/>
+        <text x="98" y="101" text-anchor="middle" style="font:bold 26px Arial,sans-serif;fill:#3f3826">RC-047</text>
+      </g>
+    </g>
+    <g transform="translate(232 175) rotate(10 72 90)">
+      <g class="proof">
+        <rect x="-7" y="7" width="152" height="184" rx="6" fill="#091719" opacity=".45"/>
+        <rect width="152" height="184" rx="5" fill="url(#page)" stroke="#fffdf6" stroke-width="1.6"/>
+        <rect x="8" y="8" width="136" height="168" fill="none" rx="2" stroke="#94a781" stroke-width="1.5"/>
+        <rect x="12" y="12" width="128" height="160" fill="none" rx="1.5" stroke="#c5caac"/>
+        <path d="m64 25 12-4 12 4v8q0 8-12 14Q64 41 64 33Z" fill="#3a6039"/>
+        <path d="m70 33 4 4 8-9" stroke="#f4ffd7" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="76" y="76" style="font:bold 24px Georgia,serif;fill:#293a30" text-anchor="middle">RC-047</text>
+        <path d="M28 90H124M28 99H124M28 108H96" fill="none" stroke="#a9ae9d" stroke-width="3.3" stroke-linecap="round"/>
+        <path d="M26 149H87" stroke="#89947f" stroke-width="1.4"/>
+        <path class="sign" d="M27 133C37 136 55 121 45 120S31 150 40 144Q55 128 51 137T61 136Q63 143 69 139T84 138M33 146 77 131" stroke="#355d3b" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <g transform="translate(117 141)">
+          <g class="stamp">
+            <path d="m-15 13-6 35 12-7 8 9L3 16Z" fill="#3d762e"/>
+            <path d="m2 14 8 36 7-11 12 5-14-36Z" fill="#649937"/>
+            <path d="M0-29 5-25 12-26 15-21 21-20 22-14 27-11 26-4 30 1 26 6 27 12 22 15 20 22 13 23 10 28 4 27 0 31-5 27-12 28-15 23-21 21-22 15-28 12-26 6-30 1-26-5-27-11-21-14-20-20-14-21-11-26-5-25Z" fill="url(#seal)" stroke="#577932" stroke-width="1.2"/>
+            <circle r="20" fill="none" stroke="#3f6929" stroke-width="1.6"/>
+            <path d="m-10 0 7 8 14-16" fill="none" stroke="#2c5820" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(42 344)">
+    <text class="heading" x="-19" y="-50">Claim file <tspan class="green">RC-047</tspan></text>
+    <path d="M0 0V168" stroke="#3c4e4c" stroke-width="3"/>
+    <path class="line" d="M0 0V168" stroke="#95ca5f" stroke-width="3"/>
+    <g transform="translate(0 0)">
+      <circle r="21" fill="#142024"/>
+      <g class="step0">
+        <circle r="21" fill="#213527" stroke="#62824a" stroke-width="1.6"/>
+        <g class="icon"><rect x="-9" y="-2" width="18" height="14" rx="3"/><path d="M-6-2V-6A6 6 0 0 1 6-6V-2M0 4V7"/></g>
+        <text x="37" y="7">Legal hold applied</text>
+      </g>
+    </g>
+    <g transform="translate(0 56)">
+      <circle r="21" fill="#142024"/>
+      <g class="step1">
+        <circle r="21" fill="#213527" stroke="#62824a" stroke-width="1.6"/>
+        <g class="icon"><rect x="-9" y="-2" width="18" height="14" rx="3"/><path d="M-6-2V-6A6 6 0 0 1 6-6M0 4V7"/></g>
+        <text x="37" y="7">Dispute closed, hold released</text>
+      </g>
+    </g>
+    <g transform="translate(0 112)">
+      <circle r="21" fill="#142024"/>
+      <g class="step2">
+        <circle r="21" fill="#213527" stroke="#62824a" stroke-width="1.6"/>
+        <g class="icon"><path d="M-11-7H11M-4-7V-11H4V-7M-8-4-7 9Q-7 11-5 11H5Q7 11 7 9L8-4M-3-2V6M3-2V6"/></g>
+        <text x="37" y="7">Deletion request completed</text>
+      </g>
+    </g>
+    <g transform="translate(0 168)">
+      <circle r="21" fill="#142024"/>
+      <g class="step3">
+        <circle r="21" fill="#213527" stroke="#62824a" stroke-width="1.6"/>
+        <g class="icon"><path d="M-2 11H-10V-12H4L10-6V-2M3-12V-5H10M-6-6H-2M-6-1H1M0 5 4 9 13 0"/></g>
+        <text x="37" y="7" class="green">Signed deletion certificate</text>
+      </g>
+    </g>
+  </g>
+</svg>

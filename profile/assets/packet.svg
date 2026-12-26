@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400" role="img" aria-labelledby="title desc">
+  <title id="title">One scan, three documents and a page for review</title>
+  <desc id="desc">RC-047.pdf contains five pages. The two-page invoice goes to Finance, the waybill to Receiving and the receipt to the order file. Page five waits for someone to identify it.</desc>
+  <style>
+    text { font: 20px Arial, sans-serif; fill: #e6edf3 }
+    .print { font: bold 22px Georgia, serif; fill: #39392f }
+    .stamp { font: bold 14px Georgia, serif; fill: #b74641; stroke: none; text-anchor: middle }
+    .folio, .order { font: 12px Georgia, serif; fill: #46453e; text-anchor: end }
+    .sub { font-size: 19px; fill: #b4c2c8 }
+    .name { font-size: 24px; font-weight: bold }
+    .file { font-size: 28px; font-weight: bold }
+    .recipient { font-size: 22px; font-weight: bold; fill: #ade765 }
+    .review { fill: #ffcb72 }
+    .wire { fill: none; stroke-width: 2; stroke: #445558; stroke-linecap: round }
+    .track { stroke: #9ad35f; stroke-width: 2.5; stroke-dasharray: 101 102 }
+    .pending { stroke: #ffcb72 }
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { animation: scan 10s ease-in-out infinite }
+      .bundle { transform-origin: -54px 89px; animation: fan 10s ease-in-out infinite }
+      .track, .copy, .result, .route { animation-duration: 10s; animation-iteration-count: infinite; animation-timing-function: ease-in-out }
+      .s0 .track { animation-name: trace0 }
+      .s0 .copy { animation-name: fly0 }
+      .s0 .result { animation-name: label0 }
+      .s0 .route { animation-name: assign0 }
+      .s1 .track { animation-name: trace1 }
+      .s1 .copy { animation-name: fly1 }
+      .s1 .result { animation-name: label1 }
+      .s1 .route { animation-name: assign1 }
+      .s2 .track { animation-name: trace2 }
+      .s2 .copy { animation-name: fly2 }
+      .s2 .result { animation-name: label2 }
+      .s2 .route { animation-name: assign2 }
+      .s3 .track { animation-name: trace3 }
+      .s3 .copy { animation-name: fly3 }
+      .s3 .result { animation-name: label3 }
+      .s3 .route { animation-name: assign3 }
+    }
+    @keyframes fan {
+      0%,100% { transform: rotate(0) }
+      12%,93% { transform: rotate(var(--spread)) }
+    }
+    @keyframes scan {
+      0%,16%,100% { opacity: 0; transform: translateY(-95px) }
+      4% { opacity: 1; transform: translateY(-95px) }
+      14% { opacity: 1; transform: translateY(95px) }
+      15% { opacity: 0; transform: translateY(99px) }
+    }
+    @keyframes trace0 {
+      0%,11%,100% { stroke-dashoffset: 101 }
+      21%,94% { stroke-dashoffset: 0 }
+    }
+    @keyframes fly0 {
+      0%,11%,100% { opacity: 0; transform: translate(-244px, 92px) rotate(-8deg) scale(2.4) }
+      14% { opacity: 1 }
+      19% { opacity: 1; transform: translate(5px,-3px) rotate(0deg) scale(1.05) }
+      21%,94% { opacity: 1; transform: translate(0,0) rotate(0) scale(1) }
+      98% { opacity: 0; transform: translateY(4px) scale(.9) }
+    }
+    @keyframes label0 {
+      0%,17%,100% { opacity: .58 }
+      21%,94% { opacity: 1 }
+    }
+    @keyframes assign0 {
+      0%,20%,100% { opacity: .52; transform: translateX(-5px) }
+      25%,94% { opacity: 1; transform: translateX(0) }
+    }
+    @keyframes trace1 {
+      0%,24%,100% { stroke-dashoffset: 101 }
+      34%,94% { stroke-dashoffset: 0 }
+    }
+    @keyframes fly1 {
+      0%,24%,100% { opacity: 0; transform: translate(-244px, 0px) rotate(-8deg) scale(2.4) }
+      27% { opacity: 1 }
+      32% { opacity: 1; transform: translate(5px,-3px) rotate(9deg) scale(1.05) }
+      34%,94% { opacity: 1; transform: translate(0,0) rotate(0) scale(1) }
+      98% { opacity: 0; transform: translateY(4px) scale(.9) }
+    }
+    @keyframes label1 {
+      0%,30%,100% { opacity: .58 }
+      34%,94% { opacity: 1 }
+    }
+    @keyframes assign1 {
+      0%,33%,100% { opacity: .52; transform: translateX(-5px) }
+      38%,94% { opacity: 1; transform: translateX(0) }
+    }
+    @keyframes trace2 {
+      0%,37%,100% { stroke-dashoffset: 101 }
+      47%,94% { stroke-dashoffset: 0 }
+    }
+    @keyframes fly2 {
+      0%,37%,100% { opacity: 0; transform: translate(-244px, -92px) rotate(-8deg) scale(2.4) }
+      40% { opacity: 1 }
+      45% { opacity: 1; transform: translate(5px,-3px) rotate(-2deg) scale(1.05) }
+      47%,94% { opacity: 1; transform: translate(0,0) rotate(0) scale(1) }
+      98% { opacity: 0; transform: translateY(4px) scale(.9) }
+    }
+    @keyframes label2 {
+      0%,43%,100% { opacity: .58 }
+      47%,94% { opacity: 1 }
+    }
+    @keyframes assign2 {
+      0%,46%,100% { opacity: .52; transform: translateX(-5px) }
+      51%,94% { opacity: 1; transform: translateX(0) }
+    }
+    @keyframes trace3 {
+      0%,50%,100% { stroke-dashoffset: 101 }
+      60%,94% { stroke-dashoffset: 0 }
+    }
+    @keyframes fly3 {
+      0%,50%,100% { opacity: 0; transform: translate(-244px, -184px) rotate(-8deg) scale(2.4) }
+      53% { opacity: 1 }
+      58% { opacity: 1; transform: translate(5px,-3px) rotate(10deg) scale(1.05) }
+      60%,94% { opacity: 1; transform: translate(0,0) rotate(0) scale(1) }
+      98% { opacity: 0; transform: translateY(4px) scale(.9) }
+    }
+    @keyframes label3 {
+      0%,56%,100% { opacity: .58 }
+      60%,94% { opacity: 1 }
+    }
+    @keyframes assign3 {
+      0%,59%,100% { opacity: .52; transform: translateX(-5px) }
+      64%,94% { opacity: 1; transform: translateX(0) }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#385036"/><stop offset="1" stop-color="#10171c"/></radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".85">
+      <stop stop-color="#fcf9eb"/><stop offset=".48" stop-color="#f4eedf"/>
+      <stop offset=".5" stop-color="#e8decb"/><stop offset=".52" stop-color="#fcf6e8"/><stop offset="1" stop-color="#ece7d9"/>
+    </linearGradient>
+    <linearGradient id="steel"><stop stop-color="#819193"/><stop offset=".38" stop-color="#ecf7f9"/><stop offset="1" stop-color="#6c7c7d"/></linearGradient>
+    <path id="sheet" d="M-76-104H76Q79-104 79-101V101Q79 104 76 104H-76Q-79 104-79 101V-101Q-79-104-76-104Z" stroke="#303634" stroke-opacity=".48" stroke-width="1.6"/>
+    <g id="bars" stroke="#333734">
+      <path stroke-width="3" d="M0 0v15m6 0V0m14 0v15m6 0V0m10 0v15m3 0V0m7 0v15m11 0V0m6 0v15m5 0V0"/>
+      <path d="M3 0v15m7 0V0m3 0v15m3 0V0m7 0v15m7 0V0m2 0v15m11 0V0m8 0v15m2 0V0m7 0v15m11 0V0"/>
+    </g>
+    <g id="invoice">
+      <use href="#sheet" fill="url(#paper)"/>
+      <text x="-63" y="-67" class="print">FATURA</text>
+      <text x="63" y="-68" class="folio">1 / 2</text>
+      <path stroke="#3b403b" stroke-width="1.5" d="M-63-58H63"/>
+      <path stroke="#918e82" stroke-width="4" d="M-63-46H-11m-52 10H8M25-46H63m-29 10H63"/>
+      <path stroke="#9a9486" fill="none" d="M-63-23H63V43H-63ZM-63-6H63M-63 10H63M-63 26H63M8-23V43M32-23V43"/>
+      <path stroke="#827e72" stroke-width="3.5" d="M-57-14H-11M-57 2H0M-57 18H-23M-57 34H-6M15-14H26M15 2H26M15 18H26M15 34H26M38-14H57M38 2H57M38 18H57M38 34H57"/>
+      <path fill="#c7c1ad" d="M-63-23H63V-6H-63" opacity=".48"/>
+      <g transform="translate(-26 57) rotate(-7)" fill="none" stroke="#bc4a40" opacity=".89">
+        <rect x="-34" y="-13" width="68" height="26" rx="2" stroke-width="1.4"/>
+        <rect x="-31" y="-10" width="62" height="20" rx="1"/>
+        <text y="5" class="stamp">ÖRNEK</text>
+      </g>
+      <path d="M19 65q-5 1 11-12t-6 10q-10 9 10-2t8-1q-2 5 6 0t3 1l11-6m-45 17 42-6" stroke="#24437c" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+      <use href="#bars" transform="translate(-63 79) scale(.9 .8)"/>
+      <text class="order" x="63" y="90">RC-047</text>
+    </g>
+    <g id="waybill">
+      <use href="#sheet" fill="#e3eef5"/>
+      <path d="M-62-83H40M-62-59H3" stroke="#476b7a" stroke-width="9"/>
+      <path fill="#cadbe3" d="M-62-38H62V41H-62Z"/>
+      <g transform="translate(-1 0) scale(1.1)" stroke="#2c5365" fill="none" stroke-width="5" stroke-linejoin="round">
+        <path d="M-43 15V-24H8V15M8-15H29L43 2V15H35M-13 15H16M-43 15H-35M21-12V1H40"/>
+        <circle cx="-24" cy="16" r="10"/><circle cx="25" cy="16" r="10"/>
+      </g>
+      <use href="#bars" transform="translate(-61 57) scale(1.7 1.9)"/>
+    </g>
+    <g id="receipt">
+      <path d="M-62-104l8 7 8-7 8 7 8-7 8 7 8-7 8 7 8-7 8 7 8-7 8 7 8-7 8 7 8-7 8 7 8-7V104l-8-7-8 7-8-7-8 7-8-7-8 7-8-7-8 7-8-7-8 7-8-7-8 7-8-7-8 7-8-7-8 7Z" fill="#ecf6e7" stroke="#3e5648" stroke-width="2"/>
+      <path d="M-30-73H32M-46-44H11M21-44H48M-46-24H-12M21-24H48M-46-4H4M21-4H48" stroke="#728371" stroke-width="8"/>
+      <path stroke-width="4" stroke-dasharray="8 5" stroke="#61715f" d="M-46 15H50"/>
+      <circle cx="2" cy="55" r="28" stroke="#468840" stroke-width="5" fill="#c1e5ae"/>
+      <path d="M-13 55-3 65 16 43" stroke="#356835" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <g id="unknown">
+      <use href="#sheet" fill="#ffdfaa"/>
+      <path d="M-77-103H77V-76H-77" fill="#f0c782"/>
+      <path d="M-76-50H77M-76-22H77M-76 6H77M-76 34H77M-76 62H77" stroke="#dca365" stroke-width="2"/>
+      <path d="M-55-51q33-39 21-8t20-2q2-4 3 7l12-9m-14 9 50-8M-55-23q17-21 17-8t15-4l7 11 8-7m4 5 42-9M-54 3Q-6-22-35 3l42-7M-52 28l54-9" stroke="#866035" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M76 49v52H24Z" fill="#c59959"/>
+      <path d="M78 48H23V103Z" fill="#fff1ce"/>
+    </g>
+    <path id="clip" d="M-48-104v-1q0-13 10-13t10 12v10q0 9-7 9t-7-9v-6" stroke-linecap="round" fill="none"/>
+    <g id="folder" fill="none" stroke="#ade765" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+      <path d="M-13 8V-8q0-3 3-3h6l4 4h10q2 0 2 2v2M-13 8l3-9q.5-2 3-2h19q3 0 2 3l-3 8q-.6 2-3 2H-10q-3 0-3-2" fill="#223722"/>
+    </g>
+    <g id="inspect" fill="none" stroke="#ffcb72" stroke-width="2.5" stroke-linecap="round">
+      <circle r="10" cx="-2" cy="-2" fill="#3c2e20"/>
+      <path d="M5 5l8 8M-2-6v4m0 4v.1"/>
+    </g>
+    <path id="arrow" d="M-12 0H10M4-6l6 6-6 6" fill="none" stroke="#748486" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <rect width="838" height="398" x="1" y="1" rx="16" fill="#10171c" stroke="#354349"/>
+  <ellipse cx="149" cy="154" rx="141" ry="151" fill="url(#glow)"/>
+  <g class="wire">
+    <path d="M243 197C308 197 279 338 341 338H348" />
+    <path d="M243 197C308 197 279 246 341 246H348" />
+    <path d="M243 197C308 197 279 154 341 154H348" />
+    <path d="M243 197C308 197 279 62 341 62H348" />
+    <g class="s3"><path pathLength="100" class="track pending" d="M243 197C308 197 279 338 341 338H348"/></g>
+    <g class="s2"><path pathLength="100" class="track" d="M243 197C308 197 279 246 341 246H348"/></g>
+    <g class="s1"><path pathLength="100" class="track" d="M243 197C308 197 279 154 341 154H348"/></g>
+    <g class="s0"><path pathLength="100" class="track" d="M243 197C308 197 279 62 341 62H348"/></g>
+  </g>
+  <g transform="translate(137 154) scale(1.04)">
+    <g class="bundle" style="--spread: 19deg" transform="rotate(19 -54 89)"><use href="#unknown"/></g>
+    <g class="bundle" style="--spread: 11deg" transform="rotate(11 -54 89)"><use href="#receipt" x="21"/></g>
+    <g class="bundle" style="--spread: 5deg" transform="rotate(5 -54 89)"><use href="#waybill"/></g>
+    <g class="bundle" style="--spread: -1deg" transform="rotate(-1 -54 89)"><use href="#sheet" fill="#e8e4d9"/></g>
+    <g class="bundle" style="--spread: -8deg" transform="rotate(-8 -54 89)">
+      <use href="#invoice"/>
+      <use href="#clip" x="1" y="2" stroke="#1e2323" stroke-opacity=".38" stroke-width="5"/>
+      <use href="#clip" stroke="url(#steel)" stroke-width="3.8"/>
+      <g class="sweep" opacity="0" stroke-linecap="round">
+        <path d="M-83 0H83" stroke="#88d73d" stroke-width="12" opacity=".34"/>
+        <path d="M-83 0H83" stroke="#488224" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+  <g text-anchor="middle" transform="translate(158 339)">
+    <text class="file">RC-047.pdf</text>
+    <text class="sub" y="29">5 scanned pages</text>
+  </g>
+  <g class="s0" transform="translate(0 62)">
+    <g class="result">
+      <text class="name" x="439" y="-4">Invoice</text>
+      <text class="sub" x="439" y="22">Pages 1–2</text>
+    </g>
+    <g class="route">
+      <use href="#arrow" x="602"/>
+      <use href="#folder" x="661"/>
+      <text class="recipient" x="688" y="7">Finance</text>
+    </g>
+  </g>
+  <g class="s1" transform="translate(0 154)">
+    <g class="result">
+      <text class="name" x="439" y="-4">Waybill</text>
+      <text class="sub" x="439" y="22">Page 3</text>
+    </g>
+    <g class="route">
+      <use href="#arrow" x="602"/>
+      <use href="#folder" x="661"/>
+      <text class="recipient" x="688" y="7">Receiving</text>
+    </g>
+  </g>
+  <g class="s2" transform="translate(0 246)">
+    <g class="result">
+      <text class="name" x="439" y="-4">Receipt</text>
+      <text class="sub" x="439" y="22">Page 4</text>
+    </g>
+    <g class="route">
+      <use href="#arrow" x="602"/>
+      <use href="#folder" x="661"/>
+      <text class="recipient" x="688" y="7">Order file</text>
+    </g>
+  </g>
+  <g class="s3" transform="translate(0 338)">
+    <g class="result">
+      <text class="name" x="439" y="-4">Unknown</text>
+      <text class="sub" x="439" y="22">Page 5</text>
+    </g>
+    <g class="route">
+      <use href="#arrow" x="602"/>
+      <use href="#inspect" x="661"/>
+      <text class="recipient review" x="688" y="7">Review</text>
+    </g>
+  </g>
+  <g class="s0" transform="translate(381 62)">
+    <g class="copy">
+      <g transform="rotate(-4) scale(.32)">
+        <use href="#invoice" transform="translate(14 -5) rotate(9)"/>
+        <use href="#invoice"/>
+      </g>
+    </g>
+  </g>
+  <g class="s1" transform="translate(381 154)">
+    <g class="copy">
+      <g transform="rotate(5) scale(.32)">
+        <use href="#waybill"/>
+      </g>
+    </g>
+  </g>
+  <g class="s2" transform="translate(381 246)">
+    <g class="copy">
+      <g transform="rotate(-6) scale(.32)">
+        <use href="#receipt"/>
+      </g>
+    </g>
+  </g>
+  <g class="s3" transform="translate(381 338)">
+    <g class="copy">
+      <g transform="rotate(6) scale(.32)">
+        <use href="#unknown"/>
+      </g>
+    </g>
+  </g>
+</svg>

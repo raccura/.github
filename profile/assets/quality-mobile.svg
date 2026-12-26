@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="586" viewBox="0 0 420 586" role="img" aria-labelledby="title description">
+  <title id="title">The supplier moves on the invoice</title>
+  <desc id="description">The supplier now appears below the line items. As accuracy falls on newer invoices, Raccura routes the supplier field to a reviewer and leaves the other fields alone.</desc>
+  <style>
+    text { font: 20px Arial, sans-serif; fill: #e6edf3 }
+    .caption { font-weight: bold; fill: #c0cdd2 }
+    .ink { font-weight: bold; fill: #212a2f; font-size: 18px }
+    .key { font-size: 14px; font-weight: bold; fill: #555e56; letter-spacing: 1px }
+    .supplier { font-size: 15px; font-weight: bold; fill: #212a2f; letter-spacing: -.15px }
+    .chart { font-size: 26px; font-weight: bold }
+    .amber { fill: #ffca7c }
+    .green { fill: #ade765 }
+    .sub { font-size: 18px; fill: #c5cfd1 }
+    .status { font-size: 22px; font-weight: bold }
+    .line { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 4 }
+    .drop { stroke-dasharray: 240; stroke-dashoffset: 0 }
+    .route { stroke-dasharray: 145; stroke-dashoffset: 0 }
+    .stable { opacity: 0 }
+    .glow { transform-origin: 351px 121px }
+    @media (prefers-reduced-motion: no-preference) {
+      .incoming { animation: arrive 11s infinite }
+      .new { animation: move 11s infinite }
+      .items { animation: lift 11s infinite }
+      .change { animation: change 11s infinite }
+      .marker { animation: mark 11s infinite }
+      .route { animation: route 11s infinite }
+      .drop { animation: decline 11s linear infinite }
+      .stable { animation: stable 11s infinite }
+      .review { animation: review 11s infinite }
+      .endpoint { animation: end 11s infinite }
+      .glow { animation: pulse 11s infinite }
+    }
+    @keyframes arrive {
+      0%,100% { opacity: 0; transform: translateY(-10px) }
+      7%,96% { opacity: 1; transform: translateY(0) }
+    }
+    @keyframes move {
+      0%,12%,100% { transform: translateY(-97px) }
+      27%,96% { transform: translateY(0) }
+    }
+    @keyframes lift {
+      0%,12%,100% { transform: translateY(68px); opacity: 1 }
+      16% { transform: translateY(68px); opacity: 0 }
+      23% { transform: translateY(0); opacity: 0 }
+      30%,96% { transform: translateY(0); opacity: 1 }
+    }
+    @keyframes change {
+      0%,12%,100% { fill: #d9f1ae; stroke: #628d32 }
+      26%,96% { fill: #ffe1ab; stroke: #b77323 }
+    }
+    @keyframes mark { 0%,25%,100% { opacity: 0 } 35%,96% { opacity: 1 } }
+    @keyframes route { 0%,20%,100% { stroke-dashoffset: 145 } 32%,96% { stroke-dashoffset: 0 } }
+    @keyframes decline { 0%,33%,100% { stroke-dashoffset: 240 } 54%,96% { stroke-dashoffset: 0 } }
+    @keyframes end { 0%,49%,100% { opacity: 0 } 52%,96% { opacity: 1 } }
+    @keyframes pulse {
+      0%,51%,70%,100% { opacity: 0; transform: scale(.7) }
+      53%,72% { opacity: .75; transform: scale(1) }
+      67%,69%,86%,99% { opacity: 0; transform: scale(2.5) }
+    }
+    @keyframes stable { 0%,47%,100% { opacity: 1 } 50%,97% { opacity: 0 } }
+    @keyframes review {
+      0%,50%,100% { opacity: 0; transform: translateY(6px) }
+      56%,96% { opacity: 1; transform: translateY(0) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sheet" x2=".65" y2="1">
+      <stop stop-color="#fffef9"/><stop offset="1" stop-color="#ede7d5"/>
+    </linearGradient>
+    <linearGradient id="trend" x2="0" y2="1">
+      <stop stop-color="#ade765" stop-opacity=".2"/><stop offset="1" stop-color="#ade765" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#395138"/><stop offset="1" stop-color="#10171c"/></radialGradient>
+    <pattern id="points" patternUnits="userSpaceOnUse" width="16" height="16">
+      <circle cx="4" cy="4" r=".85" fill="#b6deb1" opacity=".17"/>
+    </pattern>
+    <g id="invoice">
+      <rect x="4" y="6" width="176" height="222" rx="6" fill="#050a0a" opacity=".6"/>
+      <rect x="2" y="3" width="176" height="222" rx="6" fill="#b2b1a6"/>
+      <rect width="176" height="222" rx="6" fill="url(#sheet)"/>
+      <text x="14" y="30" class="ink">INVOICE</text>
+      <path d="M12 42H164" stroke="#979f94" stroke-width="1.5"/>
+      <g transform="translate(124 14)" stroke="#526056" stroke-width="2.8">
+        <path d="M0 1V18M5 1V18M14 1V18M24 1V18M30 1V18M38 1V18"/>
+        <path d="M9 1V18M19 1V18M33 1V18" stroke-width="1.2"/>
+      </g>
+    </g>
+    <g id="lines">
+      <path d="M14 4H79M14 18H112M134 18H161M14 33H89M134 33H161M14 48H108M134 48H161" stroke="#b6b8af" stroke-width="5" stroke-linecap="round"/>
+      <path d="M12 60H164" stroke="#b0b1a6" stroke-width="1.5"/>
+      <path d="M86 74H112M134 74H161" stroke="#899388" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="field">
+      <text x="14" y="14" class="key">SUPPLIER</text>
+      <text x="88" y="40" text-anchor="middle" class="supplier">MAVİ 047 LOJİSTİK</text>
+    </g>
+    <g id="sheets">
+      <text x="88" y="18" text-anchor="middle" class="caption">Old layout</text>
+      <g transform="translate(0 36)">
+        <use href="#invoice"/>
+        <rect x="10" y="72" width="156" height="29" rx="4" fill="#d9f1ae" stroke="#628d32" stroke-width="1.5"/>
+        <use href="#field" y="51"/>
+        <use href="#lines" y="125"/>
+      </g>
+      <g class="incoming">
+        <text x="298" y="18" text-anchor="middle" class="caption amber">New layout</text>
+        <g transform="translate(210 36)">
+          <use href="#invoice"/>
+          <g class="items"><use href="#lines" y="57"/></g>
+          <g class="new">
+            <rect class="change" x="10" y="169" width="156" height="29" rx="4" fill="#ffe1ab" stroke="#b77323" stroke-width="1.5"/>
+            <use href="#field" y="148"/>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#ffca7c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path class="route" d="M177 123H182Q193 123 193 134V209Q193 220 204 220H209"/>
+        <path class="marker" d="M201 213L209 220L201 227"/>
+      </g>
+      <circle cx="177" cy="123" r="4" fill="#ade765"/>
+    </g>
+    <g id="panel">
+      <text x="1" y="23" class="chart">Supplier accuracy</text>
+      <g stroke="#39464a" stroke-width="1">
+        <path d="M8 45H359M8 90H359M8 135H359" stroke-dasharray="4 5"/>
+        <path d="M8 45V148H359" fill="none"/>
+      </g>
+      <path d="M9 65L38 59L68 65L98 53L128 59L158 54L188 57L217 54V148H9Z" fill="url(#trend)"/>
+      <path d="M9 65L38 59L68 65L98 53L128 59L158 54L188 57L217 54" class="line" stroke="#ade765"/>
+      <g class="marker">
+        <path d="M217 43V148" stroke="#e5b575" stroke-width="1.8" stroke-dasharray="4 5"/>
+        <text x="204" y="125" class="sub amber" text-anchor="end">Layout changed</text>
+      </g>
+      <path d="M217 54L244 76L270 71L300 107L325 102L351 121" class="line drop" stroke="#ffca7c"/>
+      <circle cx="217" cy="54" r="5" fill="#ade765" stroke="#10171c" stroke-width="1.5"/>
+      <g class="endpoint">
+        <circle cx="351" cy="121" r="10" fill="none" stroke="#ffca7c" stroke-width="1.5" class="glow"/>
+        <circle cx="351" cy="121" r="6.5" fill="#ffca7c" stroke="#10171c" stroke-width="2"/>
+      </g>
+      <text x="5" y="173" class="sub">Earlier invoices</text>
+      <text x="358" y="173" text-anchor="end" class="sub">Latest</text>
+      <g class="stable">
+        <rect y="189" width="364" height="77" rx="11" fill="#1d3024" stroke="#507042"/>
+        <path d="M18 226L27 235L42 217" class="line" stroke="#ade765"/>
+        <text class="status green" x="60" y="221">Automatic matching</text>
+        <text class="sub" x="60" y="247">Checking new invoices</text>
+      </g>
+      <g class="review">
+        <rect y="189" width="364" height="77" rx="11" fill="#352d23" stroke="#a67b42"/>
+        <g transform="translate(30 227)" stroke="#ffca7c" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" fill="none">
+          <path d="M-15 9L-2 -14Q0 -18 2 -14L15 9Q17 13 13 13H-13Q-17 13 -15 9Z"/>
+          <path d="M0 -5V1M0 7V7.2"/>
+        </g>
+        <text class="status amber" x="60" y="221">Supplier field in review</text>
+        <text class="sub" x="60" y="247">Other fields unaffected</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="420" height="586" rx="16" fill="#10171c"/>
+  <rect width="420" height="302" fill="url(#light)" rx="16"/>
+  <rect width="420" height="302" fill="url(#points)" rx="16"/>
+  <use href="#sheets" x="17" y="20"/>
+  <use href="#panel" x="28" y="300"/>
+</svg>

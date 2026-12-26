@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="552" viewBox="0 0 420 552" role="img" aria-labelledby="title description">
+  <title id="title">Delivery inspection · RC-047</title>
+  <desc id="description">At 00:14 the camera finds the crushed corner of carton RC-047. The speaker says “Bir koli hasarlı.” The English subtitle reads “One carton is damaged.”</desc>
+  <style>
+    text { font:20px Arial,sans-serif; fill:#e6edf3 }
+    .bold { font-weight:700 }
+    .muted { fill:#b5c5c7 }
+    .green { fill:#ade765 }
+    .small { font-size:18px }
+    .marker { transform-origin:297px 110px }
+    .camera { transform-origin:245px 122px }
+    .spoken { font:bold 28px Arial,sans-serif }
+    .caption { font:bold 23px Arial,sans-serif; fill:white }
+    .subcode { fill:#ade765; font:bold 18px Arial,sans-serif }
+    .time { font:16px Consolas,monospace; fill:#b5c5c7 }
+    .selected { font-weight:700; fill:#c0fa84 }
+    .voice { fill:#ade765; font-size:28px; font-weight:bold }
+    .tr { opacity:0 }
+    .cover { transform-origin:48px 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .playhead { animation:play 9s linear infinite }
+      .cover { animation:reveal 9s linear infinite }
+      .camera { animation:zoom 9s ease-in-out infinite }
+      .parallax { animation:pan 9s ease-in-out infinite }
+      .tr { animation:turkish 9s ease-in-out infinite }
+      .en { animation:english 9s ease-in-out infinite }
+      .marker { animation:mark 9s ease-in-out infinite }
+      .first { animation:first 9s ease-in-out infinite }
+      .second { animation:second 9s ease-in-out infinite }
+      .third { animation:third 9s ease-in-out infinite }
+      .chapter { animation:chapter 9s ease-in-out infinite }
+    }
+    @keyframes play {
+      0%,8%,100% { transform:translateX(-162px) }
+      30%,94% { transform:translateX(0) }
+    }
+    @keyframes reveal {
+      0%,8%,100% { transform:scaleX(0) }
+      30%,94% { transform:scaleX(1) }
+    }
+    @keyframes zoom {
+      0%,8%,100% { transform:translate(22px,-8px) scale(.76) }
+      30%,94% { transform:translate(0) scale(1) }
+    }
+    @keyframes pan {
+      0%,8%,100% { transform:translate(12px,-6px) }
+      30%,94% { transform:translate(0) }
+    }
+    @keyframes mark {
+      0%,24%,99%,100% { transform:scale(1.54); opacity:0 }
+      33%,94% { transform:scale(1); opacity:1 }
+    }
+    @keyframes turkish {
+      0%,7%,48%,100% { opacity:0; transform:translateY(5px) }
+      11%,44% { opacity:1; transform:translateY(0) }
+    }
+    @keyframes english {
+      0%,48%,100% { opacity:0; transform:translateY(5px) }
+      52%,94% { opacity:1; transform:translateY(0) }
+    }
+    @keyframes first { 0%,8%,100% { opacity:0 } 12%,94% { opacity:1 } }
+    @keyframes second { 0%,14%,100% { opacity:0 } 18%,94% { opacity:1 } }
+    @keyframes third { 0%,21%,100% { opacity:0 } 25%,94% { opacity:1 } }
+    @keyframes chapter { 0%,25%,100% { opacity:.6 } 33%,94% { opacity:1 } }
+  </style>
+  <defs>
+    <linearGradient id="ambient" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#303f40"/><stop offset="1" stop-color="#91a199"/>
+    </linearGradient>
+    <linearGradient id="concrete" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#849491"/><stop offset="1" stop-color="#c5cabe"/>
+    </linearGradient>
+    <linearGradient id="box" x1=".7" y1="0" x2=".2" y2="1">
+      <stop stop-color="#f7cd8f"/><stop offset="1" stop-color="#b98654"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#864928"/><stop offset="1" stop-color="#b07948"/>
+    </linearGradient>
+    <linearGradient id="shade" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#081517" stop-opacity="0"/><stop offset="1" stop-color="#081517" stop-opacity=".76"/>
+    </linearGradient>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="skewY(8)">
+      <rect x="0" y="0" width="1" height="5" fill="#91541c" fill-opacity=".09"/>
+      <path d="M2 5h1" stroke="#ffefca" stroke-opacity=".19"/>
+    </pattern>
+    <clipPath id="scene"><rect width="460" height="250" rx="10"/></clipPath>
+    <clipPath id="cell"><rect width="460" height="250" rx="21"/></clipPath>
+    <g id="dock">
+      <rect x="-70" y="-50" width="600" height="310" fill="url(#ambient)"/>
+      <path d="M-60 130 525 100V275H-60Z" fill="url(#concrete)"/>
+      <path d="M-50 246 187 119M520 213 255 107M-74 165 501 135" stroke="#536761" stroke-opacity=".65" stroke-width="2"/>
+      <path d="m-65 169 250-48 197-4-214 33Z" fill="#e5e9cf" opacity=".19"/>
+      <path d="M182 6H349V99H182Z" fill="#a8b7ab"/>
+      <path d="M115 0H155V116H115ZM357 0H533V87H357ZM-74 87H95V130H-74Z" fill="#304246"/>
+      <path d="M-65 2H12V45H-65ZM25 0H87V45H25ZM-30 53H67V111H-30ZM76 58H112V111H76ZM363 37H415V95H363ZM421 48H509V95H421ZM418-34H501V35H418Z" fill="#b78d60"/>
+      <path d="M-7 54V109M51 0V43M389 38V91M460 47V95" stroke="#edd09b" stroke-width="10"/>
+      <path d="M-40 49H122M-40 112H121M121-40V133M356-26V113M350 98H526M352 38H526" fill="none" stroke="#243b40" stroke-width="9"/>
+      <path d="M-40 48H122M-40 112H121M350 98H526M352 38H526" fill="none" stroke="#95aaa3" stroke-width="3"/>
+      <path d="M0 0H460V141H0Z" fill="#263e40" opacity=".23"/>
+    </g>
+    <g id="carton">
+      <ellipse cx="239" cy="199" rx="160" ry="20" fill="#1e332c" opacity=".25"/>
+      <path d="m55 191 182-41 138 32-108 47Z" fill="#1e332c" opacity=".42"/>
+      <path d="M89 67 272 90 287 113 299 124 294 135 304 149V222L89 192Z" fill="url(#box)"/>
+      <path d="M89 67 272 90 287 113 299 124 294 135 304 149V222L89 192Z" fill="url(#grain)"/>
+      <path d="m304 222 69-46V54l-100 33 14 26 12 11-5 11 10 14Z" fill="url(#edge)"/>
+      <path d="M89 67 174 30 373 54 323 78 287 81 275 91Z" fill="#f1cb91"/>
+      <path d="M89 68 272 91M89 67 174 30 373 54" stroke="#ffdfa8" fill="none" stroke-width="2"/>
+      <path d="M187 79 267 41 301 45 218 83Z" fill="#ffdfad"/>
+      <path d="m187 79 31 4v127l-31-4Z" fill="#f1daac"/>
+      <path d="M202 81 284 44M202 81V208" fill="none" stroke="#8c5b32" stroke-opacity=".26" stroke-width="1.5"/>
+      <path d="M195 192V94M210 171V97" stroke="#fdf3d8" opacity=".47" stroke-width="3"/>
+      <path d="m224 184 26 4m-21-9v-18m-5 4 5-5 5 7m11 14v-18m-5 4 5-5 5 7" fill="none" stroke="#875b32" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="m324 140 21-11v19l-21 11Z" fill="#f5c88d" opacity=".62"/>
+      <path d="m328 143 10-5m-10 10 13-7" stroke="#6b471b" stroke-width="2"/>
+      <path d="m236 94 33 10 10 23 15 2 12 29 9-25 15-9-5-20 11-27-25 1-8-8-27 17-17 2Z" fill="#663b23"/>
+      <path d="m253 87 26 1 6 18 21 11-24 6-19-17Z" fill="#ce8f4c"/>
+      <path d="m278 88 22-22 16 11-7 19-14-4Z" fill="#edb770"/>
+      <path d="m295 93 14 3 7-19 20-2-13 23-18 13Z" fill="#b57b3f"/>
+      <path d="m316 77-16-11 11-3 21 8-4 5Z" fill="#ffe5ae"/>
+      <path d="m250 89 32 34 12 4 12 31-18-21-22-9Z" fill="#ab673b"/>
+      <path d="m303 115-7 12 10 17 6-14 18-6-16-8-6-5Z" fill="#824c25"/>
+      <path d="m291 94-13-6-19 1m49 21 15-12 13-24m-74 41 14 14 13 4 17 35m6-27 8-11 14-4-5-14 13-29" stroke="#693d24" fill="none" stroke-width="1.8"/>
+      <path d="m243 102 29 32 16 7 12 22m22-28 14-7 3-24 18-35" stroke="#f7c38d" stroke-opacity=".66" fill="none" stroke-width="1.5"/>
+      <g transform="matrix(1 .13 0 1 99 99)">
+        <rect width="82" height="63" rx="2" fill="#fcf8eb"/>
+        <text x="41" y="22" style="font:bold 19px Arial,sans-serif;fill:#2b2921" text-anchor="middle">RC-047</text>
+        <path d="M9 30H70M9 35H37" stroke="#716f5f" stroke-width="2"/>
+        <path d="M10 43V57M14 43V57M20 43V57M23 43V57M30 43V57M38 43V57M46 43V57M52 43V57M61 43V57M66 43V57M72 43V57" stroke="#282c23" stroke-width="2"/>
+        <path d="M18 43V57M34 43V57M49 43V57M58 43V57M70 43V57" stroke="#282c23" stroke-width="3"/>
+      </g>
+    </g>
+    <path id="target" d="M266 53H246V73M328 53H348V73M246 146V166H266M348 146V166H328" fill="none" stroke-linecap="round"/>
+  </defs>
+  <rect x="2" y="3" width="416" height="546" rx="16" fill="#121b20" stroke="#405044"/>
+  <g transform="translate(20 20) scale(0.826087)" clip-path="url(#scene)">
+    <g class="parallax"><use xlink:href="#dock"/></g>
+    <g class="camera"><use xlink:href="#carton"/></g>
+    <g class="marker">
+      <use xlink:href="#target" stroke="#1a3116" stroke-width="6.4" opacity=".68"/>
+      <use xlink:href="#target" stroke="#bcff79" stroke-width="3.5"/>
+    </g>
+    <rect x="0" y="172" width="460" height="78" fill="url(#shade)"/>
+    <g class="tr">
+      <rect x="115" y="194" width="230" height="42" rx="7" fill="#081014" opacity=".93"/>
+      <text class="subcode" x="128" y="222">TR</text>
+      <text class="caption" x="167" y="223">Bir koli hasarlı.</text>
+    </g>
+    <g class="en">
+      <rect x="69" y="194" width="322" height="42" rx="7" fill="#081014" opacity=".93"/>
+      <text class="subcode" x="83" y="222">EN</text>
+      <text class="caption" x="122" y="223">One carton is damaged.</text>
+    </g>
+  </g>
+  <g transform="translate(26 250)">
+    <text class="muted small" y="0">Chapter 3 of 3</text>
+    <g class="chapter">
+      <text class="bold green" y="34" style="font-size:25px">Crushed corner</text>
+      <text class="green bold" text-anchor="end" x="366" y="34">00:14</text>
+    </g>
+    <path d="M0 51H366" stroke="#39484e"/>
+  </g>
+  <g transform="translate(25 330)">
+    <path d="M1-9V-5M6-12V-2M11-16V2M16-11V-3M21-9V-5" fill="none" stroke="#ade765" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="34" class="muted small">Speaker 1 · Turkish</text>
+    <g transform="translate(0 38)">
+      <text class="spoken" x="0">Bir</text><text class="spoken" x="47">koli</text><text class="spoken" x="103">hasarlı.</text>
+      <text class="voice first" x="0">Bir</text><text class="voice second" x="47">koli</text><text class="voice third" x="103">hasarlı.</text>
+    </g>
+  </g>
+  <g>
+    <text class="time" x="48" y="399" text-anchor="middle">00:12</text>
+    <text class="time" x="129" y="399" text-anchor="middle">00:13</text>
+    <text class="time selected" x="210" y="399" text-anchor="middle">00:14</text>
+    <text class="time" x="291" y="399" text-anchor="middle">00:15</text>
+    <text class="time" x="372" y="399" text-anchor="middle">00:16</text>
+    <path stroke="#52616a" stroke-width="1.5" d="M88.5 389V399M169.5 389V399M250.5 389V399M331.5 389V399"/>
+    <g transform="translate(20.00 413) scale(0.15826 .176)" clip-path="url(#cell)">
+      <use xlink:href="#dock"/><use xlink:href="#carton" transform="translate(230 125) scale(0.76) translate(-230 -125)"/>
+    </g>
+    <g transform="translate(96.80 413) scale(0.15826 .176)" clip-path="url(#cell)">
+      <use xlink:href="#dock"/><use xlink:href="#carton" transform="translate(230 125) scale(0.81) translate(-230 -125)"/>
+    </g>
+    <g transform="translate(173.60 413) scale(0.15826 .176)" clip-path="url(#cell)">
+      <use xlink:href="#dock"/><use xlink:href="#carton" transform="translate(230 125) scale(0.90) translate(-230 -125)"/>
+    </g>
+    <g transform="translate(250.40 413) scale(0.15826 .176)" clip-path="url(#cell)">
+      <use xlink:href="#dock"/><use xlink:href="#carton" transform="translate(230 125) scale(1.04) translate(-230 -125)"/>
+    </g>
+    <g transform="translate(327.20 413) scale(0.15826 .176)" clip-path="url(#cell)">
+      <use xlink:href="#dock"/><use xlink:href="#carton" transform="translate(230 125) scale(1.12) translate(-230 -125)"/>
+    </g>
+    <rect x="20" y="464" width="380" height="68" rx="5" fill="#1d2d34"/>
+    <path id="wave" d="M25 497v2M29 496v4M33 496v4M37 497v2M41 496v4M45 497v2M49 493v10M53 485v26M57 477v42M61 469v58M65 486v24M69 468v60M73 481v34M77 487v22M81 494v8M85 496v4M89 490v16M93 488v20M97 470v56M101 480v36M105 490v16M109 490v16M113 490v16M117 469v58M121 483v30M125 489v18M129 495v6M133 496v4M137 488v20M141 487v22M145 470v56M149 483v30M153 490v16M157 483v30M161 486v24M165 471v54M169 489v18M173 494v8M177 494v8M181 491v14M185 474v48M189 484v28M193 474v48M197 478v40M201 475v46M205 477v42M209 494v8M213 495v6M217 497v2M221 496v4M225 496v4M229 497v2M233 496v4M237 496v4M241 489v18M245 485v26M249 484v28M253 488v20M257 496v4M261 496v4M265 497v2M269 496v4M273 495v6M277 493v10M281 481v34M285 489v18M289 487v22M293 495v6M297 496v4M301 493v10M305 492v12M309 479v38M313 488v20M317 492v12M321 495v6M325 497v2M329 495v6M333 494v8M337 482v32M341 484v28M345 489v18M349 492v12M353 494v8M357 481v34M361 487v22M365 488v20M369 494v8M373 497v2M377 496v4M381 497v2M385 496v4M389 497v2M393 497v2" stroke-linecap="round" stroke-width="2.4" fill="none"/>
+    <use xlink:href="#wave" stroke="#78918d"/>
+    <clipPath id="spoken"><rect class="cover" x="48" y="464" width="162" height="68"/></clipPath>
+    <g clip-path="url(#spoken)">
+      <rect x="48" y="464" width="162" height="68" fill="#2a442c"/>
+      <use xlink:href="#wave" stroke="#ade765"/>
+    </g>
+    <g transform="translate(210 413)">
+      <g class="playhead">
+        <path d="M0 0V121" stroke="#0c1911" stroke-width="5.5" opacity=".86"/>
+        <path d="M0 0V121" stroke="#c0fa84" stroke-width="2.5"/>
+        <path d="M-8-9H8V0L0 8-8 0Z" fill="#c0fa84" stroke="#111b16" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

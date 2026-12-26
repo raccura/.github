@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390" viewBox="0 0 840 390" role="img" aria-labelledby="title desc">
+  <title id="title">The fourth invoice</title>
+  <desc id="desc">Three corrected invoices lead to one approved supplier match. On invoice four, the supplier field matches automatically.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .part1 { animation: part1 12s ease-in-out infinite;  }
+      .part2 { animation: part2 12s ease-in-out infinite;  }
+      .part3 { animation: part3 12s ease-in-out infinite;  }
+      .part4 { animation: part4 12s ease-in-out infinite;  }
+      .part5 { animation: part5 12s ease-in-out infinite; transform-origin:15px 0 }
+      .part6 { animation: part6 12s ease-in-out infinite;  }
+      .part7 { animation: part7 12s ease-in-out infinite;  }
+      .part8 { animation: part8 12s ease-in-out infinite;  }
+      .part9 { animation: part9 12s ease-in-out infinite;  }
+      .part10 { animation: part10 12s ease-in-out infinite;  }
+      .part11 { animation: part11 12s ease-in-out infinite;  }
+      .part12 { animation: part12 12s ease-in-out infinite;  }
+      .part13 { animation: part13 12s ease-in-out infinite;  }
+      .part14 { animation: part14 12s ease-in-out infinite;  }
+      .part15 { animation: part15 12s ease-in-out infinite;  }
+      .part16 { animation: part16 12s ease-in-out infinite;  }
+      .part17 { animation: part17 12s ease-in-out infinite; transform-origin:307px 187px }
+      .part18 { animation: part18 12s ease-in-out infinite;  }
+    }
+    @keyframes part1 { 0%,0%, 19%,100%{opacity:0} 3%,16%{opacity:1} }
+    @keyframes part2 { 0%,17%, 35%,100%{opacity:0} 20%,32%{opacity:1} }
+    @keyframes part3 { 0%,33%, 62%,100%{opacity:0} 36%,59%{opacity:1} }
+    @keyframes part4 { 0%,61%{opacity:0;transform:translateY(0px)} 64%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part5 { 0%,5%{transform:scaleX(0)} 12%,98%{transform:scaleX(1)} 100%{transform:scaleX(0)} }
+    @keyframes part6 { 0%,69%{opacity:0;transform:translateY(-22px)} 74%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part7 { 0%,3%,17%,33%,60%,100%{transform:translate(0)} 20%,36%,63%{transform:translate(5px,-8px) rotate(1deg)} 24%,41%,68%{transform:translate(0)} }
+    @keyframes part8 { 0%,72%{opacity:0;transform:translateY(6px)} 77%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part9 { 0%,12%{stroke-dashoffset:155} 25%{stroke-dashoffset:104} 41%{stroke-dashoffset:53} 64%,97%{stroke-dashoffset:0} 100%{stroke-dashoffset:155} }
+    @keyframes part10 { 0%,9%{opacity:0;transform:translateY(6px)} 14%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part11 { 0%,25%{opacity:0;transform:translateY(6px)} 30%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part12 { 0%,44%{opacity:0;transform:translateY(6px)} 49%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part13 { 0%,34%, 45%,100%{opacity:0} 37%,42%{opacity:1} }
+    @keyframes part14 { 0%,63%{opacity:0;transform:translateY(6px)} 68%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part15 { 0%,68%{opacity:0;transform:translateY(6px)} 73%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part16 { 0%,35%{opacity:0;transform:translate(29px,35px)}40%,43%{opacity:1;transform:translate(0)}45%{transform:translateY(3px)}48%,100%{opacity:0} }
+    @keyframes part17 { 0%,43%{opacity:0;transform:scale(.3)} 45%{opacity:1} 53%,100%{opacity:0; transform:scale(1.7)} }
+    @keyframes part18 { 0%,72%{opacity:0;transform:translateY(6px)} 77%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+  </style>
+  <defs>
+    <linearGradient id="sheet" x1="0" x2=".9" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#ede7d5"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#314c2d"/><stop offset="1" stop-color="#10171c"/></radialGradient>
+    <pattern id="points" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r=".85" fill="#b6deb1" opacity=".17"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="840" height="390" fill="#10171c" rx="16" stroke="none" stroke-width="1"/>
+  <g transform="translate(0 0)" ><rect x="4" y="0" width="400" height="390" fill="url(#light)" rx="16" stroke="none" stroke-width="1"/><rect x="0" y="0" width="407" height="390" fill="url(#points)" rx="16" stroke="none" stroke-width="1"/></g><g transform="translate(43 60)" ><g transform="rotate(-6 161 130)" ><rect x="-8" y="3" width="324" height="269" fill="#b4b4a5" rx="7" stroke="none" stroke-width="1"/></g><g transform="rotate(4 161 130)"><rect x="0" y="-2" width="324" height="269" fill="#d9d8c8" rx="7" stroke="none" stroke-width="1"/></g><g class="part7"><rect x="0" y="0" width="322" height="265" fill="url(#sheet)" rx="6" stroke="none" stroke-width="1"/><path d="M18 65H304" stroke="#c0c0b6" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(22 18)" ><path d="M0 25L12 1L24 25Z M13 25L25 1L37 25Z" stroke="#212a2f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="72" y="44" style="font-family:Arial, sans-serif;font-size:23px;font-weight:700;fill:#212a2f;text-anchor:start">INVOICE</text>
+<g class="part1" style="opacity:0"><text x="300" y="42" style="font-family:Consolas, monospace;font-size:20px;font-weight:700;fill:#212a2f;text-anchor:end">Nº 01</text>
+</g><g class="part2" style="opacity:0"><text x="300" y="42" style="font-family:Consolas, monospace;font-size:20px;font-weight:700;fill:#212a2f;text-anchor:end">Nº 02</text>
+</g><g class="part3" style="opacity:0"><text x="300" y="42" style="font-family:Consolas, monospace;font-size:20px;font-weight:700;fill:#212a2f;text-anchor:end">Nº 03</text>
+</g><g class="part4"><text x="300" y="42" style="font-family:Consolas, monospace;font-size:20px;font-weight:700;fill:#212a2f;text-anchor:end">Nº 04</text>
+</g><text x="20" y="91" style="font-family:Consolas, monospace;font-size:15px;font-weight:700;fill:#656b68;text-anchor:start">SUPPLIER</text>
+<g class="part5"><rect x="15" y="100" width="292" height="36" fill="#d9f1ae" rx="4" stroke="#628d32" stroke-width="1.5"/></g><text x="22" y="125" style="font-family:Arial, sans-serif;font-size:23px;font-weight:700;fill:#212a2f;text-anchor:start">MAVİ 047 LOJİSTİK</text>
+<path d="M20 157H167M20 171H126M20 185H150M234 157H302M252 171H302" stroke="#bbbdaf" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(20 211)" ><rect x="0" y="0" width="3" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="4" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="8" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="12" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="16" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="20" y="0" width="3" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="24" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="28" y="0" width="3" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="32" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="36" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="40" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="44" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="48" y="0" width="3" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="52" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="56" y="0" width="3" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="60" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="64" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="68" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="72" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="76" y="0" width="3" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="80" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="84" y="0" width="3" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="88" y="0" width="2" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="92" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/><rect x="96" y="0" width="1" height="29" fill="#212a2f" rx="0" stroke="none" stroke-width="1"/></g><g class="part6"><g transform="translate(230 215)" ><g transform="rotate(-7)"><rect x="-73" y="-23" width="146" height="46" fill="none" rx="6" stroke="#346016" stroke-width="2"/><rect x="-68" y="-18" width="136" height="36" fill="none" rx="4" stroke="#346016" stroke-width="1"/><text x="0" y="9" style="font-family:Consolas, monospace;font-size:26px;font-weight:700;fill:#346016;text-anchor:middle">S-042</text>
+</g></g></g></g><g class="part8"><g transform="translate(318 214)" ><g transform="scale(0.85)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#ade765" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(333 190)" ><g transform="scale(0.45)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#ade765" stroke-linecap="round" stroke-linejoin="round" /></g></g></g></g><g transform="translate(435 42)" ><text x="4" y="25" style="font-family:Arial, sans-serif;font-size:26px;font-weight:700;fill:#f1f5f4;text-anchor:start">Match supplier</text>
+<text x="364" y="24" style="font-family:Consolas, monospace;font-size:20px;font-weight:700;fill:#ade765;text-anchor:end">S-042</text>
+<path d="M21 66V220" stroke="#35464b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g class="part9"><path d="M21 66V220" stroke="#ade765" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="155"/></g><circle cx="21" cy="67" r="13" fill="#10171c" stroke="#35464b" stroke-width="1.8"/><text x="49" y="74" style="font-family:Arial, sans-serif;font-size:20px;font-weight:400;fill:#afc2c8;text-anchor:start">Invoice 1</text>
+<g class="part10"><circle cx="21" cy="67" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(21 67)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="352" y="74" style="font-family:Arial, sans-serif;font-size:20px;font-weight:400;fill:#f1f5f4;text-anchor:end">Reviewer match</text>
+</g><circle cx="21" cy="120" r="13" fill="#10171c" stroke="#35464b" stroke-width="1.8"/><text x="49" y="127" style="font-family:Arial, sans-serif;font-size:20px;font-weight:400;fill:#afc2c8;text-anchor:start">Invoice 2</text>
+<g class="part11"><circle cx="21" cy="120" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(21 120)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="352" y="127" style="font-family:Arial, sans-serif;font-size:20px;font-weight:400;fill:#f1f5f4;text-anchor:end">Reviewer match</text>
+</g><circle cx="21" cy="173" r="13" fill="#10171c" stroke="#35464b" stroke-width="1.8"/><text x="49" y="180" style="font-family:Arial, sans-serif;font-size:20px;font-weight:400;fill:#afc2c8;text-anchor:start">Invoice 3</text>
+<g class="part12"><circle cx="21" cy="173" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(21 173)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="352" y="180" style="font-family:Arial, sans-serif;font-size:20px;font-weight:700;fill:#ade765;text-anchor:end">Rule approved</text>
+</g><g class="part13" style="opacity:0"><text x="352" y="180" style="font-family:Arial, sans-serif;font-size:20px;font-weight:700;fill:#ffca6c;text-anchor:end">Save match?</text>
+</g><g class="part14"><rect x="0" y="201" width="369" height="52" fill="#223a27" rx="10" stroke="#507d3b" stroke-width="1"/></g><circle cx="21" cy="226" r="13" fill="#10171c" stroke="#35464b" stroke-width="1.8"/><text x="49" y="233" style="font-family:Arial, sans-serif;font-size:20px;font-weight:700;fill:#f1f5f4;text-anchor:start">Invoice 4</text>
+<g class="part15"><circle cx="21" cy="226" r="12" fill="#203728" stroke="#ade765" stroke-width="2"/><g transform="translate(21 226)" ><path d="M-6 0l4 4 8-9" stroke="#ade765" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="352" y="233" style="font-family:Arial, sans-serif;font-size:20px;font-weight:700;fill:#ade765;text-anchor:end">Auto-matched</text>
+</g><g class="part16" style="opacity:0"><g transform="translate(307 187)" ><path d="M0 0L8 26L13 19L20 31L25 28L18 16L27 15Z" stroke="#212a2f" stroke-width="1.6" fill="#f1f5f4" stroke-linecap="round" stroke-linejoin="round" /></g></g><g class="part17" style="opacity:0"><circle cx="307" cy="187" r="13" fill="none" stroke="#ade765" stroke-width="2"/></g><g class="part18"><path d="M5 269H363" stroke="#35464b" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="4" y="299" style="font-family:Arial, sans-serif;font-size:20px;font-weight:500;fill:#dffeac;text-anchor:start">No correction needed on invoice 4.</text>
+</g></g>
+</svg>

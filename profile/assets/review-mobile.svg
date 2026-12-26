@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="582" viewBox="0 0 420 582" role="img" aria-labelledby="title desc">
+  <title id="title">Recheck one quantity on invoice RC-047</title>
+  <desc id="desc">The first quantity looks like 16. A reviewer draws a box around it. Raccura reads 10 units at €80 and 2 at €100. The subtotal changes from €1,480 to the printed €1,000. With 20% VAT the total is €1,200.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".18">
+      <stop stop-color="#e8dfcd"/><stop offset=".07" stop-color="#faf4e6"/>
+      <stop offset=".41" stop-color="#f5eddd"/><stop offset=".46" stop-color="#e2d6c0"/><stop offset=".47" stop-color="#fff9ed"/>
+      <stop offset=".57" stop-color="#f9f3e7"/><stop offset=".93" stop-color="#f2ead9"/><stop offset="1" stop-color="#eae0cc"/>
+    </linearGradient>
+    <linearGradient id="fold" x2=".015" y2="1">
+      <stop stop-color="#b5a17a" stop-opacity="0"/><stop offset=".5" stop-color="#b5a17a" stop-opacity=".6"/>
+      <stop offset=".52" stop-color="#fff9ed"/><stop offset="1" stop-color="#fff9ed" stop-opacity="0"/>
+    </linearGradient>
+    <path id="slip" d="M0 2L7 4 15 1 25 3 39 0 53 4 66 1 75 4 88 0 101 4 118 1 128 4 144 0 157 5 169 1 183 4 198 0 207 4 223 1 237 3 252 1 268 5 282 0 299 4 312 0 326 5 344 1 354 4 364 1V335l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4l-7-4-7 4Z"/>
+    <g id="target" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+      <path d="M0 10V0H10M44 0H54V10M54 30V40H44M10 40H0V30"/>
+    </g>
+    <g id="barcode" stroke="#2a2b28">
+      <path stroke-width="3" d="M0 0v15m6 0V0m14 0v15m6 0V0m10 0v15m3 0V0m7 0v15m11 0V0m6 0v15m5 0V0"/>
+      <path d="M3 0v15m7 0V0m3 0v15m3 0V0m7 0v15m7 0V0m2 0v15m11 0V0m8 0v15m2 0V0m7 0v15m11 0V0"/>
+    </g>
+  </defs>
+  <style>
+    text { font: 21px Arial, sans-serif; fill: #e6edf3 }
+    .slip text { font: 22px Georgia, serif; fill: #34312c }
+    .slip .title { font-weight: bold; font-size: 27px; letter-spacing: .7px }
+    .slip .id { font: 18px Consolas, monospace }
+    .slip .column { font: bold 17px Arial, sans-serif; fill: #4d483d }
+    .slip .total { font-weight: bold; font-size: 24px }
+    .slip .ink { fill: none; stroke: #314678; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.6 }
+    .heading { font-size: 23px; font-weight: bold }
+    .calc { font-size: 28px; font-weight: bold }
+    .muted { fill: #b4c2c8 }
+    .sum { font-size: 46px; font-weight: bold; letter-spacing: -1.6px }
+    .green { fill: #ade765 }
+    .amber { fill: #ffcb72 }
+    .status { font-size: 20px; font-weight: bold }
+    .before, .beam { opacity: 0 }
+    .thread { stroke-dasharray: 102; stroke-dashoffset: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .pointer { animation: drag 10s ease-in-out infinite }
+      .selection { animation: select-cell 10s ease-in-out infinite }
+      .beam { animation: scan 10s ease-in-out infinite }
+      .before { animation: uncertain 10s ease-in-out infinite }
+      .after { animation: correct 10s ease-in-out infinite }
+      .match { animation: match 10s ease-in-out infinite }
+      .thread { animation: connect 10s ease-in-out infinite }
+      .marker { animation: highlight 10s ease-in-out infinite }
+    }
+    @keyframes drag {
+      0%,100% { opacity: 0; transform: translate(240px,181px) }
+      6% { opacity: 1; transform: translate(220px,171px) }
+      17%,20% { opacity: 1; transform: translate(108px,94px) }
+      19% { transform: translate(108px,94px) scale(.8) }
+      32%,36% { opacity: 1; transform: translate(162px,134px) }
+      41%,94% { opacity: 1; transform: translate(163px,135px) }
+      98% { opacity: 0; transform: translate(190px,148px) }
+    }
+    @keyframes select-cell {
+      0%,20%,100% { opacity: 0; transform: scale(0) }
+      22% { opacity: 1 }
+      32%,96% { opacity: 1; transform: scale(1) }
+      99% { opacity: 0; transform: scale(1) }
+    }
+    @keyframes scan {
+      0%,32%,55%,100% { opacity: 0; transform: translateY(3px) }
+      35%,49% { opacity: 1; transform: translateY(3px) }
+      42% { opacity: 1; transform: translateY(37px) }
+    }
+    @keyframes uncertain {
+      0%,49%,100% { opacity: 1 }
+      52%,97% { opacity: 0 }
+    }
+    @keyframes correct {
+      0%,52%,100% { opacity: 0; transform: translateY(3px) }
+      57%,95% { opacity: 1; transform: translateY(0) }
+      97% { opacity: 0; transform: translateY(0) }
+    }
+    @keyframes highlight {
+      0%,54%,100% { opacity: 0 }
+      59%,95% { opacity: 1 }
+    }
+    @keyframes connect {
+      0%,57% { stroke-dashoffset: 102; opacity: 1 }
+      65%,94% { stroke-dashoffset: 0; opacity: 1 }
+      98%,100% { stroke-dashoffset: 0; opacity: 0 }
+    }
+    @keyframes match {
+      0%,63%,100% { opacity: 0 }
+      68%,95% { opacity: 1 }
+    }
+  </style>
+  <rect x="1" y="1" width="418" height="580" rx="16" fill="#10171c" stroke="#354349"/>
+  <g transform="translate(28 18)" class="slip">
+    <use href="#slip" x="3" y="5" fill="#000" opacity=".28"/>
+    <use href="#slip" fill="url(#paper)"/>
+    <text x="22" y="41" class="title">FATURA</text>
+    <text x="342" y="39" text-anchor="end" class="id">RC-047</text>
+    <path fill="#d4cdbb" fill-opacity=".55" d="M22 56H342V90H22Z"/>
+    <path d="M22 56H342V181H22ZM22 90H342M22 137H342M99 56V181M171 56V181M247 56V181" stroke="#958c79" stroke-width="1.2" fill="none"/>
+    <g text-anchor="middle">
+      <text x="61" y="79" class="column">Item</text>
+      <text x="135" y="79" class="column">Qty</text>
+      <text x="209" y="79" class="column">Each</text>
+      <text x="295" y="79" class="column">Amount</text>
+      <text x="61" y="121">Box A</text>
+      <text x="61" y="167">Box B</text>
+      <text x="135" y="167">2</text>
+    </g>
+    <g text-anchor="end">
+      <text x="236" y="121">€80</text>
+      <text x="236" y="167">€100</text>
+      <text x="331" y="121">€800</text>
+      <text x="331" y="167">€200</text>
+    </g>
+    <g transform="translate(108 94)">
+      <g class="selection">
+        <rect width="54" height="40" fill="#aee663" fill-opacity=".37" stroke="#558331" rx="2"/>
+        <use href="#target" stroke="#416b1c"/>
+      </g>
+      <path class="ink" d="M11 14 21 8 15 31M38 7C30 6 24 26 28 30S41 23 42 14C43 8 40 8 37 10L34 13"/>
+      <path class="ink" opacity=".49" d="M29 19q6-4 12-3"/>
+      <path d="M-9 16 63 7V19L-9 28Z" fill="url(#fold)" opacity=".78"/>
+      <g class="beam" stroke-linecap="round">
+        <path d="M3 0H51" stroke="#71bc36" stroke-width="7" opacity=".55"/>
+        <path d="M3 0H51" stroke="#36611d" stroke-width="2"/>
+      </g>
+    </g>
+    <path d="M0 211 365 175V195L0 230Z" fill="url(#fold)" opacity=".6"/>
+    <rect x="236" y="189" width="105" height="32" rx="5" fill="#d9f2b4" stroke="#60922a" stroke-width="2" class="marker"/>
+    <text x="28" y="212">Subtotal</text>
+    <text x="28" y="246">VAT (20%)</text>
+    <text x="28" y="285" class="total">Invoice total</text>
+    <path d="M22 257H342" stroke="#625d4f" stroke-width="1.5"/>
+    <g text-anchor="end">
+      <text x="331" y="212">€1,000</text>
+      <text x="331" y="246">€200</text>
+      <text x="331" y="285" class="total">€1,200</text>
+    </g>
+    <use href="#barcode" transform="translate(28 302) scale(1.6 1)"/>
+    <path d="M239 313q18-18 16-9t11-2q-4 10 10 3t0 5l35-10M251 319l71-17" fill="none" stroke-width="2" stroke="#21417e" stroke-linecap="round"/>
+    <g class="pointer" transform="translate(163 135)">
+      <path d="M2 2 27 12 16 16 12 27Z" fill="#000" opacity=".25"/>
+      <path d="M0 0 25 10 14 14 10 25Z" fill="#16251b" stroke="white" stroke-linejoin="round" stroke-width="2.3"/>
+    </g>
+  </g>
+  <g transform="translate(26 373)">
+    <g transform="translate(2 0)" fill="none" stroke="#ade765" stroke-width="2.2" stroke-linecap="round">
+      <path d="M0 6V0H6M18 0H24V6M0 16V22H6M18 22H24V16M8 11H16M12 7V15"/>
+    </g>
+    <text class="heading" x="40" y="19">Box A quantity</text>
+    <g transform="translate(0 62)">
+      <g class="before">
+        <text class="calc amber" x="80">16</text>
+        <text class="calc" x="124">× €80</text>
+        <text class="calc muted" x="210">=</text>
+        <text class="calc amber" x="344" text-anchor="end">€1,280</text>
+      </g>
+      <g class="after">
+        <text class="calc muted">16</text>
+        <path d="M-1-5 32-15" stroke="#ffcb72" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M44-10H67M61-16l6 6-6 6" fill="none" stroke="#b4c2c8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <text class="calc green" x="80">10</text>
+        <text class="calc" x="124">× €80</text>
+        <text class="calc muted" x="210">=</text>
+        <text class="calc green" x="344" text-anchor="end">€800</text>
+      </g>
+    </g>
+    <path d="M0 79H344" stroke="#3f5156" stroke-width="1.5"/>
+    <text x="0" y="106" class="muted">Calculated subtotal</text>
+    <g transform="translate(-1 149)">
+      <text class="sum amber before">€1,480</text>
+      <text class="sum green after">€1,000</text>
+    </g>
+    <g transform="translate(0 183)">
+      <g class="before">
+        <circle cx="13" cy="-8" r="11" stroke="#ffcb72" stroke-width="2" fill="#3b3221"/>
+        <path d="M13-13v6m0 4v.1" fill="none" stroke-linecap="round" stroke-width="2.6" stroke="#ffcb72"/>
+        <text x="38" class="status amber">€480 above the printed amount</text>
+      </g>
+      <g class="match">
+        <circle cx="13" cy="-8" r="11" stroke="#ade765" stroke-width="2" fill="#233b24"/>
+        <path d="M8-8l3.5 4L18-12" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" stroke="#ade765"/>
+        <text x="38" class="status green">Matches the invoice</text>
+      </g>
+    </g>
+  </g>
+  <path d="M369 223H382Q401 223 401 241V488Q401 501 384 501H184" class="thread" pathLength="100" fill="none" stroke="#82bc49" stroke-width="2.7" stroke-linecap="round"/>
+  <g fill="#ade765" stroke="#1e341e" stroke-width="2">
+    <circle cx="369" cy="223" r="5.5" class="marker"/>
+    <circle cx="184" cy="501" r="5.5" class="match"/>
+  </g>
+</svg>

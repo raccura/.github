@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="604" viewBox="0 0 420 604" role="img" aria-labelledby="title desc">
+  <title id="title">A saved search spots the next delivery</title>
+  <desc id="desc">A search for damaged cartons finds RC-047. When order RC-048 arrives with two damaged cartons, the claims team receives an alert.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .part1 { animation: part1 11s ease-in-out infinite; transform-origin:55px 0 }
+      .part2 { animation: part2 11s ease-in-out infinite; transform-origin:347px 71px }
+      .part3 { animation: part3 11s ease-in-out infinite; transform-origin:347px 71px }
+      .part4 { animation: part4 11s ease-in-out infinite;  }
+      .part5 { animation: part5 11s ease-in-out infinite;  }
+      .part6 { animation: part6 11s ease-in-out infinite;  }
+      .part7 { animation: part7 11s ease-in-out infinite;  }
+    }
+    @keyframes part1 { 0%,2%{transform:scaleX(0)} 18%,98%{transform:scaleX(1)} 100%{transform:scaleX(0)} }
+    @keyframes part2 { 0%,20%,33%,100%{transform:rotate(0)}24%,30%{transform:rotate(19deg)}27%{transform:rotate(-16deg)} }
+    @keyframes part3 { 0%,21%{opacity:0;transform:scale(.3)} 23%{opacity:1} 31%,100%{opacity:0; transform:scale(1.7)} }
+    @keyframes part4 { 0%,15%{opacity:0;transform:translateY(6px)} 20%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part5 { 0%,42%{opacity:0;transform:translateY(-9px)} 49%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+    @keyframes part6 { 0%,51%{transform:translateY(111px);opacity:0}55%{opacity:1}65%{transform:translateY(-9px)}71%,97%{transform:translateY(0);opacity:1}100%{transform:translateY(70px);opacity:0} }
+    @keyframes part7 { 0%,68%{opacity:0;transform:translateY(6px)} 73%,98%{opacity:1;transform:translateY(0)} 100%{opacity:0} }
+  </style>
+  <defs>
+    <linearGradient id="sheet" x1="0" x2=".9" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#ede7d5"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#314c2d"/><stop offset="1" stop-color="#10171c"/></radialGradient>
+    <pattern id="points" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r=".85" fill="#b6deb1" opacity=".17"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="420" height="604" fill="#10171c" rx="16" stroke="none" stroke-width="1"/>
+  <g transform="translate(22 27)" ><text x="0" y="21" style="font-family:Arial, sans-serif;font-size:25px;font-weight:700;fill:#f1f5f4;text-anchor:start">Delivery notes</text>
+<rect x="0" y="44" width="376" height="57" fill="#19262d" rx="12" stroke="#6f9949" stroke-width="1.6"/><circle cx="27" cy="70" r="10" fill="none" stroke="#ade765" stroke-width="2.3"/><path d="M34 78l7 7" stroke="#ade765" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g class="part1"><text x="56" y="80" style="font-family:Arial, sans-serif;font-size:22px;font-weight:500;fill:#f1f5f4;text-anchor:start">Damaged cartons &gt; 0</text>
+</g><g class="part2"><g transform="translate(347 71)" ><path d="M-12 8 Q-8 4 -8 -1 A8 8 0 0 1 8 -1 Q8 4 12 8Z M-3 12Q0 16 3 12 M0 -12V-10" stroke="#ade765" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g></g><g class="part3" style="opacity:0"><circle cx="347" cy="71" r="14" fill="none" stroke="#ade765" stroke-width="1.5"/></g><text x="0" y="142" style="font-family:Arial, sans-serif;font-size:18px;font-weight:400;fill:#afc2c8;text-anchor:start">Order</text>
+<text x="369" y="142" style="font-family:Arial, sans-serif;font-size:18px;font-weight:400;fill:#afc2c8;text-anchor:end">Damaged</text>
+<path d="M0 156H376" stroke="#35464b" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g class="part4"><g transform="translate(18 184)" ><path d="M-9-12H3L10-5V12H-9ZM3-12V-5H10M-4 0H5M-4 5H3" stroke="#8edbdc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="50" y="192" style="font-family:Arial, sans-serif;font-size:21px;font-weight:700;fill:#f1f5f4;text-anchor:start">RC-047</text>
+<text x="369" y="192" style="font-family:Arial, sans-serif;font-size:21px;font-weight:500;fill:#f1f5f4;text-anchor:end">1 carton</text>
+</g><g class="part5"><rect x="0" y="214" width="376" height="56" fill="#1c3125" rx="9" stroke="#3d623c" stroke-width="1"/><g transform="translate(18 242)" ><path d="M-9-12H3L10-5V12H-9ZM3-12V-5H10M-4 0H5M-4 5H3" stroke="#ade765" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="50" y="249" style="font-family:Arial, sans-serif;font-size:21px;font-weight:700;fill:#f1f5f4;text-anchor:start">RC-048</text>
+<rect x="146" y="226" width="59" height="30" fill="#305333" rx="8" stroke="none" stroke-width="1"/><text x="175" y="247" style="font-family:Arial, sans-serif;font-size:17px;font-weight:700;fill:#ade765;text-anchor:middle">New</text>
+<text x="364" y="249" style="font-family:Arial, sans-serif;font-size:21px;font-weight:700;fill:#ade765;text-anchor:end">2 cartons</text>
+</g></g><g transform="translate(210 453)" ><rect x="-184" y="-145" width="368" height="305" fill="url(#light)" rx="18" stroke="none" stroke-width="1"/><rect x="-184" y="-145" width="368" height="305" fill="url(#points)" rx="18" stroke="none" stroke-width="1"/><path d="M-128 -9L-10 -99Q0 -106 10 -99L128 -9V112H-128Z" stroke="#b6e18e" stroke-width="1.5" fill="#94bc6b" stroke-linecap="round" stroke-linejoin="round" /><path d="M-128 -7L0 80L128 -7" stroke="none" stroke-width="0" fill="#4f763a" stroke-linecap="round" stroke-linejoin="round" /><g class="part6"><rect x="-108" y="-107" width="216" height="178" fill="url(#sheet)" rx="10" stroke="none" stroke-width="1"/><g transform="translate(-81 -78)" ><path d="M-12 8 Q-8 4 -8 -1 A8 8 0 0 1 8 -1 Q8 4 12 8Z M-3 12Q0 16 3 12 M0 -12V-10" stroke="#346016" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="-57" y="-71" style="font-family:Arial, sans-serif;font-size:21px;font-weight:700;fill:#212a2f;text-anchor:start">Claims team</text>
+<path d="M-88 -51H86" stroke="#ccd1bd" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><text x="-89" y="-18" style="font-family:Consolas, monospace;font-size:23px;font-weight:700;fill:#212a2f;text-anchor:start">RC-048</text>
+<text x="-88" y="11" style="font-family:Arial, sans-serif;font-size:18px;font-weight:700;fill:#346016;text-anchor:start">2 cartons damaged</text>
+</g><path d="M-128 -9L0 80L128 -9V111Q128 120 119 120H-119Q-128 120 -128 111Z" stroke="#e4ffc0" stroke-width="1" fill="#a0dc66" stroke-linecap="round" stroke-linejoin="round" /><path d="M-127 112L-10 36Q0 30 10 36L127 112Q126 120 119 120H-119Q-126 120 -127 112Z" stroke="#badb8e" stroke-width="1" fill="#c2f28a" stroke-linecap="round" stroke-linejoin="round" /><g class="part7"><circle cx="0" cy="81" r="24" fill="#214727" stroke="none" stroke-width="1"/><path d="M-10 80L-3 87L12 72" stroke="#dffeac" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(143 -63)" ><g transform="scale(1.1)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#ade765" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(157 -84)" ><g transform="scale(0.5)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#ade765" stroke-linecap="round" stroke-linejoin="round" /></g></g><g transform="translate(-143 -81)" ><g transform="scale(0.76)"><path d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" stroke="none" stroke-width="0" fill="#ade765" stroke-linecap="round" stroke-linejoin="round" /></g></g></g></g>
+</svg>
