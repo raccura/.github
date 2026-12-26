@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380" role="img" aria-labelledby="title desc">
+  <title id="title">A sample receipt with two private fields hidden</title>
+  <desc id="desc">A simulated privacy review hides the fictional buyer's name and account number. The shared copy keeps order RC-047, the €100 payment and the €900 balance visible.</desc>
+  <style>
+    text { font: 20px Arial, sans-serif; fill: #e6edf3 }
+    .paper text { fill: #393b36 }
+    .paper .value { text-anchor: end; font-weight: bold; fill: #1b2018 }
+    .paper .title { font: bold 26px Georgia, serif }
+    .paper .sample { font-size: 14px; letter-spacing: 2px; font-weight: bold; fill: #6b604c }
+    .heading { font-weight: bold; font-size: 29px }
+    .label { font-size: 23px; font-weight: bold }
+    .note { font-size: 19px; fill: #b4c2c8 }
+    .icon { fill: none; stroke: #ade765; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round }
+    .ready text, .ready { fill: #ade765 }
+    .checking text { fill: #ffd083 }
+    .checking, .example, .scan, .found { opacity: 0 }
+    .mask { transform-origin: 238px 0 }
+    /* Only invented placeholders animate. The default frame shows the shared copy. */
+    @media (prefers-reduced-motion: no-preference) {
+      .scan { animation: scan 10s ease-in-out infinite }
+      .example { animation: sample 10s linear infinite }
+      .found { animation: detect 10s ease-in-out infinite }
+      .mask { animation: cover 10s ease-in-out infinite }
+      .second { animation-delay: .63s }
+      .checking { animation: check 10s linear infinite }
+      .ready { animation: finish 10s linear infinite }
+      .tick { animation: tick 10s ease-out infinite; stroke-dasharray: 40 }
+    }
+    @keyframes scan {
+      0%,6% { opacity: 0; transform: translateY(0) }
+      9%,31% { opacity: 1 }
+      35%,100% { opacity: 0; transform: translateY(244px) }
+    }
+    @keyframes sample { 0%,3%,41%,100% { opacity: 0 } 7%,40% { opacity: 1 } }
+    @keyframes detect { 0%,12%,42%,100% { opacity: 0 } 15%,37% { opacity: 1 } }
+    @keyframes cover {
+      0%,49%,100% { transform: scaleX(1) }
+      5%,36% { transform: scaleX(0) }
+    }
+    @keyframes check { 0%,4%,56%,100% { opacity: 0 } 7%,53% { opacity: 1 } }
+    @keyframes finish { 0%,100% { opacity: 1 } 4%,56% { opacity: 0 } 60% { opacity: 1 } }
+    @keyframes tick { 0%,100% { stroke-dashoffset: 0 } 5%,58% { stroke-dashoffset: 40 } 66% { stroke-dashoffset: 0 } }
+  </style>
+  <defs>
+    <linearGradient id="light" x2=".8" y2="1">
+      <stop stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#efe9db"/>
+    </linearGradient>
+    <linearGradient id="sweep" x2="0" y2="1">
+      <stop stop-color="#85c549" stop-opacity="0"/>
+      <stop offset="1" stop-color="#85c549" stop-opacity=".44"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.2" fill="#91a4a5" opacity=".25"/>
+    </pattern>
+    <path id="sheet" d="M38 24H438V346l-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9-10 9-10-9Z"/>
+  </defs>
+  <rect width="820" height="380" rx="16" fill="#10171c"/>
+  <rect width="466" height="380" rx="16" fill="url(#dots)"/>
+  <use href="#sheet" fill="#000" opacity=".26" transform="translate(4 6)"/>
+  <use href="#sheet" fill="url(#light)"/>
+  <g class="paper">
+    <text x="56" y="67" class="title">Payment receipt</text>
+    <rect x="319" y="42" width="96" height="30" rx="4" fill="none" stroke="#998d78" stroke-width="1.5"/>
+    <text x="368" y="62" class="sample" text-anchor="middle">SAMPLE</text>
+    <path d="M54 90H418M54 289H418" stroke="#c1bcae" stroke-width="1.5"/>
+    <path d="M41 195H430" stroke="#b0aa9b" stroke-dasharray="5 5" stroke-width="1.5"/>
+    <path d="M38 186a9 9 0 0 1 0 18M438 186a9 9 0 0 0 0 18" fill="#10171c"/>
+    <text x="56" y="128">Account holder</text>
+    <text x="56" y="170">Account number</text>
+    <g class="value">
+      <text x="413" y="128" class="value example">Example Buyer</text>
+      <text x="413" y="170" class="value example second">TEST 0000 0000</text>
+    </g>
+    <text x="56" y="233">Order</text>
+    <text x="413" y="233" class="value">RC-047</text>
+    <text x="56" y="273">Extra payment</text>
+    <text x="413" y="273" class="value">€100</text>
+    <text x="56" y="326" class="label">Balance due</text>
+    <text x="413" y="326" class="label value">€900</text>
+  </g>
+  <g class="scan">
+    <rect x="41" y="63" width="392" height="29" fill="url(#sweep)"/>
+    <path d="M41 92H433" stroke="#4b891b" stroke-width="2"/>
+  </g>
+  <g fill="#ffb040" fill-opacity=".18" stroke="#a26400" stroke-width="2">
+    <rect class="found" x="232" y="100" width="190" height="39" rx="7"/>
+    <rect class="found second" x="232" y="142" width="190" height="39" rx="7"/>
+  </g>
+  <g fill="#1c2529">
+    <rect class="mask" x="238" y="106" width="176" height="27" rx="4"/>
+    <rect class="mask second" x="238" y="148" width="176" height="27" rx="4"/>
+  </g>
+  <g transform="translate(482 38)">
+    <path class="icon" d="M22 0Q32 7 42 8V21Q42 37 22 46 2 37 2 21V8Q12 7 22 0Z" style="fill:#203622"/>
+    <path class="icon tick" d="m13 22 6 6 13-14" stroke-width="3"/>
+    <text x="59" y="34" class="heading">Privacy check</text>
+    <path d="M0 68H307" stroke="#344349"/>
+    <g class="icon" transform="translate(0 91)">
+      <path d="M3 1 29 27M7 5Q2 10 1 14Q9 29 23 23M13 3Q24 1 31 14L28 19M11 10A6 6 0 0 0 20 18"/>
+    </g>
+    <g class="checking"><text class="label" x="47" y="112">Private</text></g>
+    <g class="ready"><text class="label" x="47" y="112">Hidden</text></g>
+    <text x="47" y="141" class="note">Name and account number</text>
+    <g class="icon" transform="translate(0 172)">
+      <path d="M1 14Q15-8 31 14 15 36 1 14Z"/>
+      <circle cx="16" cy="14" r="5"/>
+    </g>
+    <text x="47" y="193" class="label">Visible</text>
+    <text x="47" y="222" class="note">Order and both amounts</text>
+    <rect y="249" width="306" height="57" rx="11" fill="#19252a" stroke="#344349"/>
+    <g class="checking">
+      <text class="label" x="153" y="286" text-anchor="middle">Checking receipt…</text>
+    </g>
+    <g class="ready">
+      <rect y="249" width="306" height="57" rx="11" fill="#203622" stroke="#70984c"/>
+      <path class="icon" d="m49 278 7 7 13-15"/>
+      <text class="label" x="84" y="286">Ready to share</text>
+    </g>
+  </g>
+</svg>

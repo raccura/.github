@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="370" viewBox="0 0 820 370" role="img" aria-labelledby="terms-title terms-description">
+  <title id="terms-title">The exception on page 147 of 200</title>
+  <desc id="terms-description">The sample delivery contract generally allows 30 days for claims. Footnote 1 on page 147 says to report transit damage within 48 hours of delivery.</desc>
+  <style>
+    text { font: 20px Arial, sans-serif; fill: #e6edf3 }
+    .folio { font: 16px Georgia, serif; fill: #625e54 }
+    .section { font: bold 28px Georgia, serif; fill: #272b29 }
+    .copy { font: 22px Georgia, serif; fill: #393934 }
+    .footnote { font: 22px Georgia, serif; fill: #223a16 }
+    .pages { font-size: 22px; font-weight: bold; font-variant-numeric: tabular-nums }
+    .green { fill: #ade765 }
+    .muted { fill: #b4c2c8 }
+    .answer { font-size: 52px; font-weight: bold; letter-spacing: -1.5px }
+    .marker { transform-origin: 59px 0 }
+    .progress { transform-origin: 512px 0 }
+    .thread { stroke-linecap: round; stroke-dasharray: 108; stroke-dashoffset: 0 }
+    /* The printed exception and its citation stay in place when motion is off. */
+    @media (prefers-reduced-motion: no-preference) {
+      .sheets { animation: browse 11s linear infinite }
+      .counter { animation: count 11s linear infinite }
+      .progress { animation: locate 11s linear infinite }
+      .marker { animation: mark 11s ease-in-out infinite }
+      .thread { animation: connect 11s ease-in-out infinite }
+      .ends { animation: anchor 11s ease-in-out infinite }
+      .result { animation: confirm 11s ease-in-out infinite }
+    }
+    @keyframes browse {
+      0%,5% { transform: translateY(2338px) }
+      10% { transform: translateY(2004px) }
+      15% { transform: translateY(1670px) }
+      20% { transform: translateY(1336px) }
+      25% { transform: translateY(1002px) }
+      30% { transform: translateY(668px) }
+      35% { transform: translateY(334px); animation-timing-function: ease-out }
+      43%,100% { transform: translateY(0) }
+    }
+    @keyframes count {
+      0%,5% { transform: translateY(252px) }
+      10% { transform: translateY(216px) }
+      15% { transform: translateY(180px) }
+      20% { transform: translateY(144px) }
+      25% { transform: translateY(108px) }
+      30% { transform: translateY(72px) }
+      35% { transform: translateY(36px); animation-timing-function: ease-out }
+      43%,100% { transform: translateY(0) }
+    }
+    @keyframes locate {
+      0%,5% { transform: scaleX(.007) }
+      25% { transform: scaleX(.87) }
+      30% { transform: scaleX(.98) }
+      43%,100% { transform: scaleX(1) }
+    }
+    @keyframes mark {
+      0%,43% { transform: scaleX(0) }
+      55%,100% { transform: scaleX(1) }
+    }
+    @keyframes connect {
+      0%,53% { stroke-dashoffset: 108 }
+      63%,100% { stroke-dashoffset: 0 }
+    }
+    @keyframes anchor { 0%,53% { opacity: 0 } 59%,100% { opacity: 1 } }
+    @keyframes confirm { 0%,55% { opacity: .65 } 65%,100% { opacity: 1 } }
+  </style>
+  <defs>
+    <linearGradient id="parchment" x2="1" y2="1">
+      <stop stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#f3ecdd"/>
+    </linearGradient>
+    <pattern id="ticks" patternUnits="userSpaceOnUse" x="512" y="95" width="7" height="24">
+      <path d="M1 0V24" stroke="#10171c" stroke-width="2.5"/>
+    </pattern>
+    <clipPath id="reader"><rect x="31" y="23" width="406" height="312" rx="7"/></clipPath>
+    <clipPath id="page-no"><rect x="618" y="40" width="55" height="31"/></clipPath>
+    <g id="page">
+      <rect x="31" y="23" width="406" height="312" rx="7" fill="url(#parchment)"/>
+      <path d="M66 92H404" stroke="#aaa799"/>
+      <path stroke="#bbb9ad" stroke-width="8" d="M66 125H390M66 146H405M66 167H342M66 206H391M66 227H402M66 248H371M66 269H274"/>
+      <path d="M66 301H145" stroke="#bebdb4" stroke-width="4"/>
+    </g>
+  </defs>
+
+  <rect width="820" height="370" rx="16" fill="#10171c"/>
+  <rect x="42" y="35" width="406" height="312" rx="7" fill="#97978e"/>
+  <rect x="37" y="29" width="406" height="312" rx="7" stroke="#6c6d67" fill="#d8d6cb"/>
+  <g clip-path="url(#reader)">
+    <rect x="31" y="23" width="406" height="312" fill="#333a3b"/>
+    <g class="sheets">
+      <g transform="translate(0 -2338)"><use href="#page"/><text class="section" x="66" y="73">Delivery agreement</text></g>
+      <g transform="translate(0 -2004)"><use href="#page"/><text class="section" x="66" y="73">Payment terms</text></g>
+      <g transform="translate(0 -1670)"><use href="#page"/><text class="section" x="66" y="73">Shipping documents</text></g>
+      <g transform="translate(0 -1336)"><use href="#page"/><text class="section" x="66" y="73">Packing requirements</text></g>
+      <g transform="translate(0 -1002)"><use href="#page"/><text class="section" x="66" y="73">Insurance</text></g>
+      <g transform="translate(0 -668)"><use href="#page"/><text class="section" x="66" y="73">Receipt of goods</text></g>
+      <g transform="translate(0 -334)"><use href="#page"/><text class="section" x="66" y="73">Inspection</text></g>
+      <rect x="31" y="23" width="406" height="312" rx="7" fill="url(#parchment)"/>
+      <path d="M384 23V57L394 49L404 57V23Z" fill="#558a24"/>
+      <text class="section" x="66" y="77">Delivery claims</text>
+      <path d="M66 95H404" stroke="#aaa799"/>
+      <text class="copy" x="66" y="133">Submit claims within 30 days</text>
+      <text class="copy" x="66" y="161">of delivery.¹</text>
+      <path d="M66 194H178" stroke="#89877a" stroke-width="1.5"/>
+      <rect class="marker" x="59" y="207" width="352" height="76" rx="6" fill="#d9f2b4" stroke="#53881f" stroke-width="2"/>
+      <text class="footnote" x="70" y="238">¹ Report transit damage within</text>
+      <text class="footnote" x="83" y="266"><tspan font-weight="bold">48 hours</tspan> of delivery.</text>
+      <text class="folio" x="402" y="315" text-anchor="end">147</text>
+    </g>
+  </g>
+
+  <g transform="translate(512 44)" stroke="#ade765" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M6 0H18L24 6V21H6ZM17 0V7H24M0 5V26H18M11 12H19M11 16H16"/>
+  </g>
+  <text class="pages" x="550" y="64">Page</text>
+  <g clip-path="url(#page-no)" text-anchor="end">
+    <g class="counter">
+      <text class="pages green" x="667" y="-188">1</text>
+      <text class="pages green" x="667" y="-152">32</text>
+      <text class="pages green" x="667" y="-116">64</text>
+      <text class="pages green" x="667" y="-80">96</text>
+      <text class="pages green" x="667" y="-44">128</text>
+      <text class="pages green" x="667" y="-8">144</text>
+      <text class="pages green" x="667" y="28">146</text>
+      <text class="pages green" x="667" y="64">147</text>
+    </g>
+  </g>
+  <text class="pages muted" x="676" y="64">of 200</text>
+  <rect x="512" y="94" width="266" height="19" fill="#425055"/>
+  <rect x="512" y="94" width="196" height="19" fill="#ade765" class="progress"/>
+  <rect x="512" y="94" width="266" height="19" fill="url(#ticks)"/>
+  <g class="result">
+    <rect x="500" y="148" width="288" height="185" rx="14" fill="#1d321e" stroke="#80bd47" stroke-width="2"/>
+    <text x="525" y="190" font-size="21">Report transit damage</text>
+    <text x="525" y="216">within</text>
+    <text class="answer green" x="523" y="274">48 hours</text>
+    <text x="525" y="308">of delivery</text>
+  </g>
+  <path class="thread" d="M411 245H500" fill="none" stroke="#79b93d" stroke-width="3"/>
+  <g class="ends" stroke="#10171c" fill="#ade765" stroke-width="2">
+    <circle cx="411" cy="245" r="6"/><circle cx="500" cy="245" r="6"/>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="256" viewBox="0 0 410 256" role="img" aria-labelledby="title desc">
+  <title id="title">Delivery video at 00:14</title>
+  <desc id="desc">A frame from a delivery video shows a carton with a crushed corner.</desc>
+  <style>
+    text { font: 17px Arial, sans-serif; fill: #e6edf3 }
+    .heading { font-weight: bold; font-size: 19px }
+    .time { font: 15px Consolas, monospace; fill: #bec9c3 }
+    .answer { font-weight: bold; fill: #b1ee76 }
+    .target { transform-origin: 251px 115px }
+    .scene { transform-origin: 251px 115px }
+    .seek { transform-origin: 27px 188px; transform: scaleX(.66) }
+    @media (prefers-reduced-motion: no-preference) {
+      .scene { animation: focus 9s ease-in-out infinite }
+      .target { animation: locate 9s ease-out infinite }
+      .seek { animation: scrub 9s ease-in-out infinite }
+    }
+    @keyframes focus {
+      0%,10%,88%,100% { transform: scale(1) }
+      35%,67% { transform: scale(1.45) }
+    }
+    @keyframes locate {
+      0%,9%,90%,100% { transform: scale(1); opacity: 1 }
+      19% { transform: scale(1.35); opacity: 0 }
+      33%,70% { transform: scale(.93); opacity: 1 }
+    }
+    @keyframes scrub {
+      0%,8%,90%,100% { transform: scaleX(.2) }
+      35%,70% { transform: scaleX(.66) }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect x="17" y="56" width="376" height="139" rx="9"/></clipPath>
+    <linearGradient id="floor" x2=".2" y2="1">
+      <stop stop-color="#768584"/><stop offset="1" stop-color="#b7bdb3"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="1" y2=".7">
+      <stop stop-color="#e9bb80"/><stop offset="1" stop-color="#bb8049"/>
+    </linearGradient>
+    <filter id="soften"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect x="2" y="3" width="406" height="250" rx="15" fill="#121b20" stroke="#405044"/>
+  <g stroke="#8bd346" stroke-width="2.2" stroke-linejoin="round" fill="none">
+    <rect x="23" y="25" width="15" height="14" rx="3"/><path d="m38 30 7-4v12l-7-4Z"/>
+  </g>
+  <text x="57" y="39" class="heading">Delivery video</text>
+  <text x="384" y="38" text-anchor="end" class="time">00:14</text>
+  <g clip-path="url(#frame)">
+    <rect x="17" y="56" width="376" height="139" fill="url(#floor)"/>
+    <g class="scene">
+    <g filter="url(#soften)">
+      <path fill="#46555b" d="M0 44H420V124L0 139Z"/>
+      <path fill="#84918c" d="M0 74H117V132H0ZM329 58H420V115H329Z"/>
+      <path fill="#bb9569" d="M4 38H61V92H4ZM68 42H116V92H68ZM321 71H357V104H321ZM363 58H411V104H363Z"/>
+      <path stroke="#364347" stroke-width="9" d="M0 96H137M308 107H425M120 41V147M308 35V133"/>
+      <path fill="#374a46" opacity=".55" d="M47 161 183 134 339 148 212 188Z"/>
+    </g>
+    <path d="M9 183 141 135M301 148 411 182" stroke="#4e625e" opacity=".4"/>
+    <path fill="url(#paper)" d="M118 88 240 101 253 114 250 129 257 140 257 181 118 162Z"/>
+    <path fill="#935c34" d="M257 181V140L250 129 253 114 240 101 299 82V153Z"/>
+    <path fill="#f0cb94" d="M118 88 167 67 299 82 263 96 251 94 246 100 240 101Z"/>
+    <path fill="#edce9e" d="M174 94 193 96V172L174 169Z"/>
+    <path fill="#ffe1b5" d="M174 94 221 73 239 75 193 96Z"/>
+    <path fill="#764327" d="M230 100 245 98 252 91 266 96 270 108 260 118 267 123 253 137 247 123 236 119Z"/>
+    <path fill="#d39961" d="M224 99 242 100 246 111 257 117 239 119Z"/>
+    <path fill="#ae6935" d="M222 98 239 119 247 123 254 141 244 130 228 125Z"/>
+    <path fill="#e4b57a" d="M244 100 252 91 266 96 258 108 248 105Z"/>
+    <path fill="#b47b47" d="M266 96 283 98 267 113 258 108Z"/>
+    <path d="M218 105 233 124 243 128 254 151M263 133 276 121 270 114 283 98" stroke="#73462c" stroke-width="1.5" fill="none"/>
+    <g transform="matrix(1 .13 0 1 129 110)">
+      <rect width="35" height="28" rx="1" fill="#f6edd9"/>
+      <path d="M4 5H29M4 9H18" stroke="#59655e" stroke-width="2"/>
+      <path d="M4 15v9m2-9v9m4-9v9m2-9v9m4-9v9m1-9v9m4-9v9m3-9v9m2-9v9m4-9v9" stroke="#36322b" stroke-width="1.4"/>
+    </g>
+    <g class="target">
+    <path d="M231 83H216V98M271 83H286V98M216 132V147H231M286 132V147H271" fill="none" stroke="#173c13" opacity=".5" stroke-width="5"/>
+    <path d="M231 83H216V98M271 83H286V98M216 132V147H231M286 132V147H271" fill="none" stroke="#baff72" stroke-linecap="round" stroke-width="3"/>
+    </g>
+    </g>
+    <path d="M27 188H383" stroke="#121b20" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M27 188H383" class="seek" stroke="#bcff79" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="25" y="230">Package condition</text>
+  <text x="384" y="230" text-anchor="end" class="answer">Crushed corner</text>
+</svg>

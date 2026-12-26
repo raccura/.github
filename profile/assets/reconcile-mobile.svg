@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="554" viewBox="0 0 476 554" role="img" aria-labelledby="title desc">
+  <title id="title">Three amounts for order RC-047</title>
+  <desc id="desc">The original invoice totals €1,200. A follow-up email shows €1,000 after a €200 deposit. A handwritten correction records another €100 payment. The remaining €900 is ready for human review.</desc>
+  <defs>
+    <linearGradient id="r-panel" x2="1" y2="1">
+      <stop stop-color="#213528"/>
+      <stop offset="1" stop-color="#182422"/>
+    </linearGradient>
+    <path id="r-top" pathLength="216" d="M432 119H444Q454 119 454 129V443Q454 453 444 453H429"/>
+    <path id="r-middle" pathLength="216" d="M432 217H444Q454 217 454 227V443Q454 453 444 453H429"/>
+    <path id="r-bottom" pathLength="216" d="M432 315H444Q454 315 454 325V443Q454 453 444 453H429"/>
+  </defs>
+  <style>
+    text { font: 20px Arial, sans-serif; fill: #e6edf3 }
+    .title { font-size: 24px; font-weight: 700 }
+    .source { font-weight: 700 }
+    .sub { font-size: 18px; fill: #b4c2c8 }
+    .money { font-size: 26px; font-weight: 700; text-anchor: end }
+    .row { fill: #192329; stroke: #354349 }
+    .focus { opacity: 0; fill: #ade765; fill-opacity: .09; stroke: #ade765; stroke-width: 2 }
+    .wire { fill: none; stroke: #46595b; stroke-width: 2; stroke-linecap: round }
+    .trace { opacity: 0; stroke: #ade765; stroke-width: 3; stroke-dasharray: 216 }
+    .final { opacity: 1 }
+    .first, .second { opacity: 0 }
+    .sum { font-weight: 700; font-size: 52px; letter-spacing: -1.5px }
+    .green { fill: #ade765 }
+    .amber { fill: #ffcb72; font-size: 18px; font-weight: bold }
+    @media (prefers-reduced-motion: no-preference) {
+      .focus { animation: pick 10s ease-in-out infinite }
+      .trace { animation: follow 10s ease-in-out infinite }
+      .two { animation-delay: 2.3s }
+      .three { animation-delay: 4.6s }
+      .first { animation: initial-total 10s ease-in-out infinite }
+      .second { animation: deposit 10s ease-in-out infinite }
+      .final { animation: correction 10s ease-in-out infinite }
+    }
+    @keyframes pick {
+      0%,24%,100% { opacity: 0 }
+      5%,20% { opacity: 1 }
+    }
+    @keyframes follow {
+      0%,5% { opacity: 0; stroke-dashoffset: 216 }
+      7% { opacity: 1 }
+      15%,20% { opacity: 1; stroke-dashoffset: 0 }
+      25%,100% { opacity: 0; stroke-dashoffset: 0 }
+    }
+    @keyframes initial-total {
+      0%,11% { opacity: 0; transform: translateY(6px) }
+      15%,30% { opacity: 1; transform: translateY(0) }
+      34%,100% { opacity: 0; transform: translateY(-6px) }
+    }
+    @keyframes deposit {
+      0%,34% { opacity: 0; transform: translateY(6px) }
+      38%,53% { opacity: 1; transform: translateY(0) }
+      57%,100% { opacity: 0; transform: translateY(-6px) }
+    }
+    @keyframes correction {
+      0%,7%,62%,100% { opacity: 1; transform: translateY(0) }
+      11% { opacity: 0; transform: translateY(-6px) }
+      57% { opacity: 0; transform: translateY(6px) }
+    }
+  </style>
+  <rect x="1" y="1" width="474" height="552" rx="16" fill="#10171c" stroke="#354349"/>
+  <g stroke="#ade765" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="m26 32 13-7 13 7-13 7zM26 39l13 7 13-7M26 46l13 7 13-7"/>
+  </g>
+  <text class="title" x="66" y="47">Order RC-047</text>
+  <text x="432" y="45" text-anchor="end" class="sub">3 sources</text>
+  <g class="wire">
+    <use href="#r-top"/>
+    <use href="#r-middle"/>
+    <use href="#r-bottom" stroke="#80b456"/>
+    <use href="#r-top" class="trace"/>
+    <use href="#r-middle" class="trace two"/>
+    <use href="#r-bottom" class="trace three"/>
+  </g>
+
+  <rect class="row" x="24" y="76" width="408" height="86" rx="12"/>
+  <rect class="row" x="24" y="174" width="408" height="86" rx="12"/>
+  <rect class="row" x="24" y="272" width="408" height="86" rx="12"/>
+  <g transform="translate(42 94) rotate(-5 20 25)">
+    <path d="M4 0H27L40 13V47Q40 50 36 50H4Q0 50 0 46V4Q0 0 4 0" fill="#f7f2e7"/>
+    <path d="M27 0V13H40" fill="#c7cfbd"/>
+    <path d="M7 11H20M7 19H31M7 25H25" stroke="#889187" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M7 37H32" stroke="#72a742" stroke-width="5"/>
+  </g>
+  <g stroke-linejoin="round">
+    <rect x="38" y="199" width="49" height="36" rx="5" fill="#d0dfed"/>
+    <path d="M40 233l22-18 23 18" fill="#e3ebf4" stroke="#89a3bc" stroke-width="1.6"/>
+    <path d="M39 202l23 18 24-18" fill="#f4f9ff" stroke="#89a3bc" stroke-width="2"/>
+  </g>
+  <g transform="translate(40 293) rotate(6 23 22)">
+    <path d="M0 0H46V33L35 45H0Z" fill="#fae0a8"/>
+    <path d="M35 45V33H46" fill="#d4a855"/>
+    <path d="M0 0H46V8H0Z" fill="#e5c68a"/>
+    <path d="M6 24q10-17 7-3t7-3q3-6 2 2t6 0l10-4M8 32l22-3" stroke="#375682" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <text x="103" y="113" class="source">Original invoice</text>
+  <text x="103" y="139" class="sub">Order total</text>
+  <text x="411" y="128" class="money">€1,200</text>
+  <text x="103" y="211" class="source">Follow-up email</text>
+  <text x="103" y="237" class="sub">€200 deposit paid</text>
+  <text x="411" y="226" class="money">€1,000</text>
+  <text x="103" y="309" class="source">Handwritten note</text>
+  <text x="103" y="335" class="sub">Extra €100 paid</text>
+  <text x="411" y="324" class="money green">€900</text>
+  <rect class="focus" x="309" y="94" width="115" height="50" rx="8"/>
+  <rect class="focus two" x="309" y="192" width="115" height="50" rx="8"/>
+  <rect class="focus three" x="309" y="290" width="115" height="50" rx="8"/>
+  <g stroke="#10171c" stroke-width="2">
+    <circle cx="432" cy="119" r="5" fill="#b4c2c8"/>
+    <circle cx="432" cy="217" r="5" fill="#b4c2c8"/>
+    <circle cx="432" cy="315" r="5" fill="#ade765"/>
+  </g>
+  <rect x="24" y="381" width="408" height="147" rx="13" fill="url(#r-panel)" stroke="#648d49"/>
+  <circle cx="432" cy="453" r="6" fill="#ade765" stroke="#10171c" stroke-width="2"/>
+  <g text-anchor="middle">
+    <g class="first">
+      <text x="228" y="411">Original total</text>
+      <text x="228" y="469" class="sum">€1,200</text>
+    </g>
+    <g class="second">
+      <text x="228" y="411">After deposit</text>
+      <text x="228" y="469" class="sum">€1,000</text>
+    </g>
+    <g class="final">
+      <text x="228" y="411">Balance due</text>
+      <text x="228" y="469" class="sum green">€900</text>
+    </g>
+    <text x="228" y="506" class="amber">Needs review</text>
+  </g>
+</svg>
+
